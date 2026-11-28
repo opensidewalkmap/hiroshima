@@ -65,7 +65,7 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-26T19:12:09+00:00",
+    "updated": "2026-11-27T18:56:43+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-26T19:01:18Z",
       "Versioning Data": "2026-11-22T16:11:56Z",
@@ -74,7 +74,7 @@
       "Completeness Analysis": "2026-11-26T19:07:14Z",
       "Statistical Charts": "2026-11-26T19:07:26Z",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-26T19:12:09Z",
+      "Pipeline Success": "2026-11-27T18:56:43Z",
       "Wiki check for keys": "2026-11-22T16:14:32Z"
     }
   },
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-26T19:12:09+00:00",
+    "generated_at": "2026-11-27T18:56:43+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "6f811852641f5dfab29d522535556999c683d8eb",
@@ -153,7 +153,7 @@
       "byte_size": 353,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "64093caf554165ff5418023d63a6af73fa21b92f13b5995966a405854611fe19"
+        "value": "1399550ce1eb935d94bc25f90c8dba0da2be9c4888da159abed3d8983f930383"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 471,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "104f4538c89f9d64bf69074c7c8c9e299928aed9b4771be673473ab607bdb913"
+        "value": "42380e6046015fc882d06aaec8d2adff2beaf3be69563df1a6b703f1285d83df"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 231,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "76489569fec5e0e3bdeba775b97133b75529587b6b85601ba5a5aa7d4fbf9dad"
+        "value": "1e2d7a4bb24b3c8f20a3fd1d55a6dcb6485d258aaa0555a66054bb22f58282c6"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93566,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "401469b14030eb63fbd6849a6416c1d7f35efaabf1b56b3216c3d9da08362db8"
+        "value": "499d1a66d0f8f5290c258b544452682acdc3d84c7c0bc0014cab868ec94f4800"
       }
     },
     {

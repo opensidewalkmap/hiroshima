@@ -1,6 +1,6 @@
 {
   "node_name": "Hiroshima, Japan",
-  "generated_at": "2026-11-27T18:56:38Z",
+  "generated_at": "2026-11-28T17:32:01Z",
   "bbox": [
     34.288802,
     132.178545,
@@ -28,9 +28,9 @@
       }
     },
     "Pic4Review": {
-      "status": "offline",
+      "status": "ok",
       "instances": {
-        "https://pic4review.pavie.info/#/": "offline"
+        "https://pic4review.pavie.info/#/": "ok"
       }
     },
     "MapRoulette": {
