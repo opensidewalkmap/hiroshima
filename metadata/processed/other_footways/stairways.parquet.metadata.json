@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-27T18:56:43+00:00",
+    "updated": "2026-11-29T16:59:26+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-26T19:01:18Z",
-      "Versioning Data": "2026-11-22T16:11:56Z",
-      "Data Pre-Processing": "2026-11-26T19:01:23Z",
-      "Data Quality Tool": "2026-11-26T19:02:13Z",
+      "Versioning Data": "2026-11-29T16:56:01Z",
+      "Data Pre-Processing": "2026-11-29T16:56:06Z",
+      "Data Quality Tool": "2026-11-29T16:56:12Z",
       "Completeness Analysis": "2026-11-26T19:07:14Z",
-      "Statistical Charts": "2026-11-26T19:07:26Z",
+      "Statistical Charts": "2026-11-29T16:56:17Z",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-27T18:56:43Z",
-      "Wiki check for keys": "2026-11-22T16:14:32Z"
+      "Pipeline Success": "2026-11-28T17:32:07Z",
+      "Wiki check for keys": "2026-11-29T16:59:26Z"
     }
   },
   "lineage": {
@@ -102,11 +102,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-27T18:56:43+00:00",
+    "generated_at": "2026-11-29T16:59:26+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "6f811852641f5dfab29d522535556999c683d8eb",
-      "commit_date": "2026-11-10T21:33:14-03:00"
+      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "commit_date": "2026-11-28T15:11:44-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/processed/other_footways/stairways.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 159682,
+    "byte_size": 159850,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "7fc78ab3f78041924cba0c16cfca5fefee8e56f53b629454dae325c9a459e36c"
+      "value": "5c1dce21c81dc5ff7ec801b0b8ad4bf57dd93665f600563a678dd0bbd3074d6c"
     }
   },
   "links": [

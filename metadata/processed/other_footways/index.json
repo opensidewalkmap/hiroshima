@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-27T18:56:43+00:00",
+    "updated": "2026-11-29T16:59:26+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-26T19:01:18Z",
-      "Versioning Data": "2026-11-22T16:11:56Z",
-      "Data Pre-Processing": "2026-11-26T19:01:23Z",
-      "Data Quality Tool": "2026-11-26T19:02:13Z",
+      "Versioning Data": "2026-11-29T16:56:01Z",
+      "Data Pre-Processing": "2026-11-29T16:56:06Z",
+      "Data Quality Tool": "2026-11-29T16:56:12Z",
       "Completeness Analysis": "2026-11-26T19:07:14Z",
-      "Statistical Charts": "2026-11-26T19:07:26Z",
+      "Statistical Charts": "2026-11-29T16:56:17Z",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-27T18:56:43Z",
-      "Wiki check for keys": "2026-11-22T16:14:32Z"
+      "Pipeline Success": "2026-11-28T17:32:07Z",
+      "Wiki check for keys": "2026-11-29T16:59:26Z"
     }
   },
   "lineage": {
@@ -102,11 +102,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-27T18:56:43+00:00",
+    "generated_at": "2026-11-29T16:59:26+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "6f811852641f5dfab29d522535556999c683d8eb",
-      "commit_date": "2026-11-10T21:33:14-03:00"
+      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "commit_date": "2026-11-28T15:11:44-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/informal_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 86762,
+      "byte_size": 86760,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4603426ab8f4a2f2d1582b83c862420d96d27d4be65df9862a9b79760634f05a"
+        "value": "5b8afd63e414310b7335bc7f3c0cfa6a2270d85e8a6a6233db9448c4152fca6c"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 485295,
+      "byte_size": 486085,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d7bc02b3055b645fc2775184173819c14a234556c182cce72828952a4f63ec27"
+        "value": "801fba4ed1c66d65d230312c15416f2d3173fdb39a30221acf259489333ee2e9"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 120153,
+      "byte_size": 120156,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f0a24f042463580b2da421606103b7f7dc40b532d51af9782fea077293e47759"
+        "value": "6a245a865b1945bb4862e81fd4ccb362684755f05489e190c76f11fb7f3988e0"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1012104,
+      "byte_size": 1012228,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f6f547b6b3534845caea2e8fd9f6c5a301010d0dda2935df34d73352fe659f8b"
+        "value": "e8c09132d9c5db0f70e9eed2ee277560bac11dc7acf41c8312ea2f508f52d7a0"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 159682,
+      "byte_size": 159850,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7fc78ab3f78041924cba0c16cfca5fefee8e56f53b629454dae325c9a459e36c"
+        "value": "5c1dce21c81dc5ff7ec801b0b8ad4bf57dd93665f600563a678dd0bbd3074d6c"
       }
     }
   ],
