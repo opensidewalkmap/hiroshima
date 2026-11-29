@@ -34,14 +34,14 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-11-29T16:59:26+00:00",
+    "updated": "2026-11-29T17:50:02+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-26T19:01:18Z",
       "Versioning Data": "2026-11-29T16:56:01Z",
-      "Data Pre-Processing": "2026-11-29T16:56:06Z",
-      "Data Quality Tool": "2026-11-29T16:56:12Z",
-      "Completeness Analysis": "2026-11-26T19:07:14Z",
-      "Statistical Charts": "2026-11-29T16:56:17Z",
+      "Data Pre-Processing": "2026-11-29T17:44:26Z",
+      "Data Quality Tool": "2026-11-29T17:45:17Z",
+      "Completeness Analysis": "2026-11-29T17:49:44Z",
+      "Statistical Charts": "2026-11-29T17:50:02Z",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
       "Pipeline Success": "2026-11-28T17:32:07Z",
       "Wiki check for keys": "2026-11-29T16:59:26Z"
@@ -67,7 +67,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T16:59:26+00:00",
+    "generated_at": "2026-11-29T17:50:02+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 353,
+    "byte_size": 367,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "1399550ce1eb935d94bc25f90c8dba0da2be9c4888da159abed3d8983f930383"
+      "value": "6e5319f335db3b43b47d48965403ad84ae556bf159dcfd25626343307cd33937"
     }
   },
   "links": [
