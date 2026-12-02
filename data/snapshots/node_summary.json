@@ -1,12 +1,12 @@
 {
     "schema_version": 1,
     "node_name": "Hiroshima, Japan",
-    "generated_at": "2026-11-29T17:45:06.313340+00:00",
+    "generated_at": "2026-12-02T06:52:56.685726+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 27835,
-            "known": 27835,
+            "total": 27836,
+            "known": 27836,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
@@ -14,7 +14,7 @@
                 {
                     "value": "sidewalks",
                     "count": 11105,
-                    "percent": 39.9,
+                    "percent": 39.89,
                     "color": "steelblue"
                 },
                 {
@@ -31,7 +31,7 @@
                 },
                 {
                     "value": "potential_footways",
-                    "count": 3310,
+                    "count": 3311,
                     "percent": 11.89,
                     "color": "#9569a4"
                 },
@@ -63,19 +63,19 @@
             "dominant": {
                 "value": "sidewalks",
                 "count": 11105,
-                "percent": 39.9,
+                "percent": 39.89,
                 "color": "steelblue"
             },
-            "shannonEntropy": 1.548436,
-            "effectiveDiversity": 4.704106,
-            "lengthFeatureCount": 26598,
-            "totalLengthKm": 2192.106912,
+            "shannonEntropy": 1.548457,
+            "effectiveDiversity": 4.704204,
+            "lengthFeatureCount": 26599,
+            "totalLengthKm": 2192.136272,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "sidewalks": 899.222633,
-                "crossings": 70.125439,
+                "sidewalks": 899.223392,
+                "crossings": 70.124683,
                 "main_footways": 233.113878,
-                "potential_footways": 831.999929,
+                "potential_footways": 832.029287,
                 "stairways": 18.721608,
                 "kerbs": 0.0,
                 "pedestrian_areas": 0.0,
@@ -165,8 +165,8 @@
                     "shannonEntropy": 1.301102,
                     "effectiveDiversity": 3.673343,
                     "lengthFeatureCount": 6404,
-                    "totalLengthKm": 70.125439,
-                    "unknownLengthKm": 32.368912,
+                    "totalLengthKm": 70.124683,
+                    "unknownLengthKm": 32.368155,
                     "lengthKmByCategory": {
                         "traffic_signals": 22.080215,
                         "uncontrolled": 5.198349,
@@ -294,8 +294,8 @@
             "shannonEntropy": 0.694991,
             "effectiveDiversity": 2.003691,
             "lengthFeatureCount": 11105,
-            "totalLengthKm": 899.222633,
-            "unknownLengthKm": 847.157831,
+            "totalLengthKm": 899.223392,
+            "unknownLengthKm": 847.15859,
             "lengthKmByCategory": {
                 "paving_stones": 35.828528,
                 "asphalt": 14.885419,
@@ -343,8 +343,8 @@
             "shannonEntropy": 0.626869,
             "effectiveDiversity": 1.871742,
             "lengthFeatureCount": 11105,
-            "totalLengthKm": 899.222633,
-            "unknownLengthKm": 897.493349,
+            "totalLengthKm": 899.223392,
+            "unknownLengthKm": 897.494108,
             "lengthKmByCategory": {
                 "good": 0.935526,
                 "excellent": 0.793758
@@ -402,8 +402,8 @@
             "shannonEntropy": 0.097524,
             "effectiveDiversity": 1.102438,
             "lengthFeatureCount": 11105,
-            "totalLengthKm": 899.222633,
-            "unknownLengthKm": 733.575689,
+            "totalLengthKm": 899.223392,
+            "unknownLengthKm": 733.576448,
             "lengthKmByCategory": {
                 "yes": 163.715428,
                 "contrasted": 1.66105,
@@ -451,8 +451,8 @@
             "shannonEntropy": 0.223718,
             "effectiveDiversity": 1.250718,
             "lengthFeatureCount": 11105,
-            "totalLengthKm": 899.222633,
-            "unknownLengthKm": 894.835514,
+            "totalLengthKm": 899.223392,
+            "unknownLengthKm": 894.836273,
             "lengthKmByCategory": {
                 "yes": 4.097507,
                 "no": 0.289612
@@ -480,8 +480,8 @@
             "shannonEntropy": 0.0,
             "effectiveDiversity": 0.0,
             "lengthFeatureCount": 6404,
-            "totalLengthKm": 70.125439,
-            "unknownLengthKm": 70.125439,
+            "totalLengthKm": 70.124683,
+            "unknownLengthKm": 70.124683,
             "lengthKmByCategory": {},
             "id": "traffic_calming",
             "label": "Traffic Calming",
@@ -520,8 +520,8 @@
             "shannonEntropy": -0.0,
             "effectiveDiversity": 1.0,
             "lengthFeatureCount": 11105,
-            "totalLengthKm": 899.222633,
-            "unknownLengthKm": 898.737281,
+            "totalLengthKm": 899.223392,
+            "unknownLengthKm": 898.738039,
             "lengthKmByCategory": {
                 "yes": 0.485353
             },
@@ -538,15 +538,15 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 27835,
+            "total": 27836,
             "known": 27835,
-            "unknown": 0,
+            "unknown": 1,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.016427,
-            "max": 22.30527,
-            "mean": 7.513289,
-            "median": 7.014374,
+            "min": 0.024641,
+            "max": 22.313484,
+            "mean": 7.521503,
+            "median": 7.022587,
             "bins": [
                 {
                     "label": "0–<2",
@@ -559,35 +559,35 @@
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 3435,
+                    "count": 3416,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 1092,
+                    "count": 1109,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 3132,
+                    "count": 3119,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 1872,
+                    "count": 1886,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 10463,
+                    "count": 10464,
                     "color": "#440154"
                 }
             ],
@@ -618,9 +618,9 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 27835,
+            "total": 27836,
             "known": 27817,
-            "unknown": 0,
+            "unknown": 1,
             "unknownPercent": 0.0,
             "invalid": 18,
             "min": 1.0,

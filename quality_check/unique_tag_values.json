@@ -1060,15 +1060,15 @@
         "created_by": [
             "Potlatch 0.10f"
         ],
+        "lane_markings": [
+            "no"
+        ],
         "bridge": [
             "yes",
             "covered"
         ],
         "area": [
             "yes"
-        ],
-        "lane_markings": [
-            "no"
         ],
         "source:ja": [
             "国土画像情報（カラー空中写真）国土計画局",
