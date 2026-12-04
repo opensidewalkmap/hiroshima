@@ -1,1 +1,54 @@
-[]
+[
+    {
+        "id": 192778366,
+        "user": "foldedbike",
+        "uid": 23754301,
+        "comment": "Sidewalks added",
+        "created_at": "2026-12-03T03:26:22Z",
+        "changeset_changes_count": 24,
+        "oswm_changes_count": 21,
+        "changes_count": 24,
+        "additions": 0,
+        "modifications": 21,
+        "deletions": 0
+    },
+    {
+        "id": 192778893,
+        "user": "foldedbike",
+        "uid": 23754301,
+        "comment": "Sidewalks added",
+        "created_at": "2026-12-03T04:00:25Z",
+        "changeset_changes_count": 52,
+        "oswm_changes_count": 8,
+        "changes_count": 52,
+        "additions": 3,
+        "modifications": 5,
+        "deletions": 0
+    },
+    {
+        "id": 192804617,
+        "user": "V-Block",
+        "uid": 21446397,
+        "comment": "Fix sidewalk way https://mpr.lt/c/53982/t/359902737",
+        "created_at": "2026-12-03T16:13:27Z",
+        "changeset_changes_count": 7,
+        "oswm_changes_count": 3,
+        "changes_count": 7,
+        "additions": 0,
+        "modifications": 3,
+        "deletions": 0
+    },
+    {
+        "id": 192807676,
+        "user": "sal088",
+        "uid": 24526969,
+        "comment": "道路情報更新",
+        "created_at": "2026-12-03T17:30:31Z",
+        "changeset_changes_count": 14,
+        "oswm_changes_count": 1,
+        "changes_count": 14,
+        "additions": 1,
+        "modifications": 0,
+        "deletions": 0
+    }
+]
