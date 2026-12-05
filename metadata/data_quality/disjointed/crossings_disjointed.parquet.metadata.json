@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-04T18:11:02+00:00",
+    "updated": "2026-12-05T18:06:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-02T06:52:08Z",
+      "Data Fetching": "2026-12-05T18:00:03Z",
       "Versioning Data": "2026-11-29T16:56:01Z",
-      "Data Pre-Processing": "2026-12-04T17:59:51Z",
-      "Data Quality Tool": "2026-12-04T18:00:43Z",
-      "Completeness Analysis": "2026-12-04T18:10:51Z",
-      "Statistical Charts": "2026-12-04T18:11:02Z",
-      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-12-02T07:05:14Z",
+      "Data Pre-Processing": "2026-12-05T18:00:07Z",
+      "Data Quality Tool": "2026-12-05T18:00:55Z",
+      "Completeness Analysis": "2026-12-05T18:06:23Z",
+      "Statistical Charts": "2026-12-05T18:06:35Z",
+      "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "Pipeline Success": "2026-12-04T18:15:46Z",
       "Wiki check for keys": "2026-11-29T16:59:26Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-04T18:11:02+00:00",
+    "generated_at": "2026-12-05T18:06:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/data_quality/disjointed/crossings_disjointed.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 16557,
+    "byte_size": 16682,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "adb3fd845c825da008044390b91a40f4234828c1a4a9d0734c6e3dc40faa2b18"
+      "value": "2647e115bab12c41c9ed1efc14695dacf2e5d31badf26d89d42407b850dde999"
     }
   },
   "links": [

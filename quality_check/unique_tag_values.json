@@ -100,9 +100,7 @@
         "name:en": [
             "MOTOMACHI CHIKADO",
             "promenade of peace",
-            "Motoyasu Bridge North Pedestrian Walkway",
-            "Promenade of Culture",
-            "Motoyasu Bridge South Sidewalk"
+            "Promenade of Culture"
         ],
         "survey:date": [
             "2018-11-17",
@@ -212,32 +210,13 @@
             "no",
             "yes"
         ],
-        "name:fr": [
-            "Passerelle piétonne nord du pont Motoyasu",
-            "Passerelle piétonne sud du pont Motoyasu"
-        ],
-        "name:ja-Latn": [
-            "Motoanbashi Kita hodō",
-            "Motoanbashi minami hodō"
-        ],
         "incline": [
             "up",
-            "6%",
             "down"
         ],
         "smoothness": [
             "good",
             "excellent"
-        ],
-        "bridge:name": [
-            "鶴見橋",
-            "栄橋",
-            "天満歩道橋",
-            "広電天満橋"
-        ],
-        "check_date": [
-            "2025-06-21",
-            "2025-08-03"
         ],
         "cycleway:right": [
             "lane"
@@ -245,8 +224,9 @@
         "cycleway:left": [
             "lane"
         ],
-        "bridge:name:en": [
-            "Sakae Bridge"
+        "check_date": [
+            "2025-06-21",
+            "2025-08-03"
         ],
         "construction": [
             "footway"
@@ -369,12 +349,11 @@
             "yes"
         ],
         "crossing:island": [
-            "no",
-            "yes"
-        ],
-        "crossing:signals": [
             "yes",
             "no"
+        ],
+        "crossing:signals": [
+            "yes"
         ],
         "note:ja": [
             "以前は、unmarked だった様だ。"
@@ -675,7 +654,6 @@
             "青崎第6踏切",
             "北口広場",
             "駅前通り",
-            "国際通り",
             "基町地下道",
             "ひろしま世界遺産航路",
             "えびす通り",
@@ -684,9 +662,9 @@
             "御門橋",
             "跨虹橋",
             "己斐橋歩道橋",
-            "Gate Park Plaza",
             "文化の道",
             "市道押手山線",
+            "市道押手山支線",
             "押手山林道",
             "鷹山林道",
             "市道穴郷線",
@@ -695,7 +673,6 @@
             "鬼ヶ城山林道",
             "伯耆迫林道",
             "奥井野林道",
-            "市道姫路線",
             "第二奥井野林道",
             "土山大谷林道",
             "備中橋",
@@ -723,7 +700,6 @@
             "比治山スカイウォーク",
             "十軒屋陸橋",
             "山手橋歩道橋",
-            "ふれあい広場",
             "井口明神第一横断歩道橋",
             "横川駅自由通路",
             "蟹屋陸橋",
@@ -764,7 +740,6 @@
             "石崎汽船・瀬戸内海汽船クルーズフェリー(広島－呉－松山)",
             "西広島駅自由通路",
             "広島駅南北自由通路",
-            "ピースプロムナード",
             "岡の下川水門橋",
             "尾長橋",
             "Peace Message Square",
@@ -780,16 +755,13 @@
             "昇仙橋",
             "爽籟橋",
             "楊柳橋",
-            "出会いの広場",
-            "市道押手山支線"
+            "出会いの広場"
         ],
         "name:ja": [
             "青崎第6踏切",
             "基町地下道",
             "横川 くろすろーど",
-            "御門橋",
             "己斐橋歩道橋",
-            "ゲートパークプラザ",
             "備中橋",
             "鈴ヶ峰登山コース",
             "波出石歩道橋",
@@ -817,7 +789,6 @@
             "安芸矢野ニュータウン第２歩道橋",
             "中筋地下道",
             "広島駅南北自由通路",
-            "ピースプロムナード",
             "岡の下川水門橋",
             "尾長橋"
         ],
@@ -825,15 +796,13 @@
             "Ekimae-dori",
             "MOTOMACHI CHIKADO",
             "World Heritage Sea Route",
-            "Main Gate Bridge",
+            "Mikado Bridge",
             "Straddling rainbow bridge",
-            "Gate Park Plaza",
             "Promenade of Culture",
             "Hondori",
             "Retro Bus Square",
             "Hiroshima-Miyajima",
             "Hiroshima Station Pedestrian Walkway",
-            "Peace Promenade",
             "Ryūmon Bridge",
             "Sorai Bridge",
             "Yōryū Bridge",
@@ -877,8 +846,7 @@
             "no"
         ],
         "old_name": [
-            "国道433号",
-            "広島市民球場"
+            "国道433号"
         ],
         "barrier": [
             "bollard",
@@ -894,8 +862,7 @@
         ],
         "covered": [
             "yes",
-            "arcade",
-            "colonnade"
+            "arcade"
         ],
         "noname": [
             "yes"
@@ -907,8 +874,7 @@
             "休止中"
         ],
         "wheelchair": [
-            "yes",
-            "no"
+            "yes"
         ],
         "surface": [
             "paving_stones",
@@ -925,8 +891,7 @@
             "metal",
             "earth",
             "stone",
-            "dirt",
-            "gravel"
+            "dirt"
         ],
         "level": [
             "0;2",
@@ -935,19 +900,17 @@
             "0",
             "1",
             "0;1",
-            "-2",
-            "1;2"
+            "-2"
         ],
         "motorcar": [
             "no"
         ],
         "name:ja-Hira": [
             "あおさきだい6ふみきり",
-            "ごもんばし",
+            "みかどきょう",
             "びっちゅうはし",
             "ながとろほどうきょう",
             "みすじほどうきょう",
-            "ぴーすぷろむなーど",
             "おながはし",
             "りゅうもんばし",
             "そらいばし",
@@ -986,11 +949,13 @@
             "10",
             "2",
             "1",
+            "92",
             "1.5",
             "4",
             "7",
             "6",
             "4.2",
+            "１",
             "2.4",
             "0.8",
             "0.7"
@@ -1047,21 +1012,11 @@
             "building_passage"
         ],
         "maxspeed": [
-            "30",
             "20",
             "10"
         ],
-        "maxspeed:type": [
-            "JP:urban"
-        ],
-        "sidewalk:both": [
-            "no"
-        ],
         "created_by": [
             "Potlatch 0.10f"
-        ],
-        "lane_markings": [
-            "no"
         ],
         "bridge": [
             "yes",
@@ -1115,10 +1070,8 @@
             "https://aqua-net-h.co.jp/heritage",
             "https://www.aqua-net-h.co.jp/mariho/"
         ],
-        "name:es": [
-            "Puente de la Puerta",
-            "Plaza Gate Park",
-            "Paseo de la Paz"
+        "lane_markings": [
+            "no"
         ],
         "name:fr": [
             "Pont Mikado",
@@ -1128,9 +1081,8 @@
             "Pont Yōryū"
         ],
         "name:ja-Latn": [
-            "Gomonbashi",
+            "Mikado-kyō",
             "Kokō-kyō",
-            "Pīsu Puromunādo",
             "Ryūmon-bashi",
             "Sōrai-bashi",
             "Yōryū-kyō"
@@ -1222,20 +1174,6 @@
             "Q11479447",
             "Q11547459"
         ],
-        "check_date": [
-            "2026-03-18",
-            "2026-03-22",
-            "2024-11-29"
-        ],
-        "old_name:en": [
-            "Hiroshima Municipal Stadium"
-        ],
-        "place": [
-            "square"
-        ],
-        "start_date": [
-            "2023-03-31"
-        ],
         "yh:STRUCTURE": [
             "地上",
             "橋"
@@ -1270,6 +1208,11 @@
             "mountain_hiking",
             "hiking"
         ],
+        "fixme": [
+            "根谷川拡張で土手上の道路が大幅に移動したことにより、この道路が何であるか、またその位置の現状が不詳です",
+            "根谷川拡張で土手上の道路が大幅に移動したことにより、この小道の接続位置の現状は不詳です",
+            "Exact location unknown"
+        ],
         "trail_visibility": [
             "good",
             "intermediate",
@@ -1287,12 +1230,15 @@
             "separate",
             "yes"
         ],
+        "check_date": [
+            "2026-03-22",
+            "2024-11-29"
+        ],
         "abutters": [
             "retail"
         ],
-        "fixme": [
-            "根谷川拡張で土手上の道路が大幅に移動したことにより、この小道の接続位置の現状は不詳です",
-            "Exact location unknown"
+        "landuse": [
+            "farmland"
         ],
         "ramp:wheelchair": [
             "separate"
@@ -1333,9 +1279,6 @@
         "hiser": [
             "GSImaps/ort"
         ],
-        "informal": [
-            "yes"
-        ],
         "service": [
             "parking_aisle"
         ],
@@ -1345,17 +1288,14 @@
         "steps": [
             "down"
         ],
-        "colonnade:left": [
-            "open"
+        "informal": [
+            "yes"
         ],
         "ramp:bicycle": [
             "yes"
         ],
         "ramp:stroller": [
             "yes"
-        ],
-        "colonnade:right": [
-            "open"
         ],
         "type": [
             "multipolygon"
@@ -1380,9 +1320,6 @@
         ],
         "wikipedia": [
             "ja:相生橋"
-        ],
-        "area:highway": [
-            "footway"
         ]
     }
 }

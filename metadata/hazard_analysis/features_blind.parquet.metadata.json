@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-04T18:11:02+00:00",
+    "updated": "2026-12-05T18:06:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-02T06:52:08Z",
+      "Data Fetching": "2026-12-05T18:00:03Z",
       "Versioning Data": "2026-11-29T16:56:01Z",
-      "Data Pre-Processing": "2026-12-04T17:59:51Z",
-      "Data Quality Tool": "2026-12-04T18:00:43Z",
-      "Completeness Analysis": "2026-12-04T18:10:51Z",
-      "Statistical Charts": "2026-12-04T18:11:02Z",
-      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-12-02T07:05:14Z",
+      "Data Pre-Processing": "2026-12-05T18:00:07Z",
+      "Data Quality Tool": "2026-12-05T18:00:55Z",
+      "Completeness Analysis": "2026-12-05T18:06:23Z",
+      "Statistical Charts": "2026-12-05T18:06:35Z",
+      "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "Pipeline Success": "2026-12-04T18:15:46Z",
       "Wiki check for keys": "2026-11-29T16:59:26Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-04T18:11:02+00:00",
+    "generated_at": "2026-12-05T18:06:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_blind.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 3234520,
+    "byte_size": 3141638,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "db1c82a4ab61de8a49d3d07270197f84687a39816115e8564a78a711c156d3da"
+      "value": "bdc22490081f7991225c26c31d684f1425543d41af87f026225e7670446610f5"
     }
   },
   "links": [
