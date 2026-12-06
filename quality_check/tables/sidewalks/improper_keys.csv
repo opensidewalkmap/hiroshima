@@ -1,5 +1,6 @@
 osm_id,feat_type,key,value,commentary
 125321991,way,crossing,traffic_signals,"It's inappropriate for Sidewalks, probably mistakenly tagged"
+125322034,way,crossing,traffic_signals,"It's inappropriate for Sidewalks, probably mistakenly tagged"
 128008666,way,crossing,unmarked,"It's inappropriate for Sidewalks, probably mistakenly tagged"
 128278053,way,crossing,traffic_signals,"It's inappropriate for Sidewalks, probably mistakenly tagged"
 128278072,way,crossing,traffic_signals,"It's inappropriate for Sidewalks, probably mistakenly tagged"

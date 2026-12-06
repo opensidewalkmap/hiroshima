@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-06T17:02:08+00:00",
+    "updated": "2026-12-06T17:59:07+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-05T18:00:03Z",
+      "Data Fetching": "2026-12-06T17:52:02Z",
       "Versioning Data": "2026-12-06T16:59:37Z",
-      "Data Pre-Processing": "2026-12-06T16:59:42Z",
-      "Data Quality Tool": "2026-12-06T16:59:49Z",
-      "Completeness Analysis": "2026-12-05T18:06:23Z",
-      "Statistical Charts": "2026-12-06T16:59:55Z",
+      "Data Pre-Processing": "2026-12-06T17:52:07Z",
+      "Data Quality Tool": "2026-12-06T17:52:48Z",
+      "Completeness Analysis": "2026-12-06T17:58:54Z",
+      "Statistical Charts": "2026-12-06T17:59:07Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
       "Pipeline Success": "2026-12-05T18:11:10Z",
       "Wiki check for keys": "2026-12-06T17:02:08Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-06T17:02:08+00:00",
+    "generated_at": "2026-12-06T17:59:07+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -119,10 +119,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/data_quality/disjointed/crossings_disjointed.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 16682,
+      "byte_size": 16557,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2647e115bab12c41c9ed1efc14695dacf2e5d31badf26d89d42407b850dde999"
+        "value": "991737591e797663905342692106cf86ae94176bac1c13cdd2ec60f183653ea3"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/data_quality/disjointed/kerbs_disjointed.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 18826,
+      "byte_size": 19918,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9e343318470d486744aad6db91008c776f4a124e944cdafc0cf640755a4cb34c"
+        "value": "e4e9125f46bc12ef6289f33db990e34b41b412cdb2e7e2b5b8bef033b350a992"
       }
     }
   ],

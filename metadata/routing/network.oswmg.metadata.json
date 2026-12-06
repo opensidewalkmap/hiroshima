@@ -34,14 +34,14 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-06T17:02:08+00:00",
+    "updated": "2026-12-06T17:59:07+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-05T18:00:03Z",
+      "Data Fetching": "2026-12-06T17:52:02Z",
       "Versioning Data": "2026-12-06T16:59:37Z",
-      "Data Pre-Processing": "2026-12-06T16:59:42Z",
-      "Data Quality Tool": "2026-12-06T16:59:49Z",
-      "Completeness Analysis": "2026-12-05T18:06:23Z",
-      "Statistical Charts": "2026-12-06T16:59:55Z",
+      "Data Pre-Processing": "2026-12-06T17:52:07Z",
+      "Data Quality Tool": "2026-12-06T17:52:48Z",
+      "Completeness Analysis": "2026-12-06T17:58:54Z",
+      "Statistical Charts": "2026-12-06T17:59:07Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
       "Pipeline Success": "2026-12-05T18:11:10Z",
       "Wiki check for keys": "2026-12-06T17:02:08Z"
@@ -67,7 +67,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-06T17:02:08+00:00",
+    "generated_at": "2026-12-06T17:59:07+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/routing/network.oswmg",
     "media_type": "application/octet-stream",
     "format": "OSWM Binary Graph",
-    "byte_size": 9353136,
+    "byte_size": 9587496,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "e90283e2ed9cd886a9f0d4b91bfd5c1b3d76ac15b3410420866a3e54f485ee9d"
+      "value": "00645ea60fe8a3b1de83519b5988b19c5cec323dbcaf47a81cb61dfb14e004bb"
     }
   },
   "links": [
