@@ -373,8 +373,8 @@
             "yes"
         ],
         "crossing:signals": [
-            "yes",
-            "no"
+            "no",
+            "yes"
         ],
         "note:ja": [
             "以前は、unmarked だった様だ。"

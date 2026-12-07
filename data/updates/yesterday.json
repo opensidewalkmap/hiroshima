@@ -1,15 +1,41 @@
 [
     {
-        "id": 192882930,
-        "user": "sal088",
-        "uid": 24526969,
-        "comment": "道路情報更新",
-        "created_at": "2026-12-05T12:59:59Z",
-        "changeset_changes_count": 12,
-        "oswm_changes_count": 2,
-        "changes_count": 12,
-        "additions": 2,
+        "id": 192925864,
+        "user": "Wish_F",
+        "uid": 6972989,
+        "comment": "西広島駅北口周辺の地物のトレースと情報の修正・追加",
+        "created_at": "2026-12-06T15:18:40Z",
+        "changeset_changes_count": 221,
+        "oswm_changes_count": 5,
+        "changes_count": 221,
+        "additions": 1,
+        "modifications": 4,
+        "deletions": 0
+    },
+    {
+        "id": 192926912,
+        "user": "Wish_F",
+        "uid": 6972989,
+        "comment": "西広島駅北口周辺の地物のトレースと情報の修正・追加",
+        "created_at": "2026-12-06T15:43:39Z",
+        "changeset_changes_count": 4,
+        "oswm_changes_count": 1,
+        "changes_count": 4,
+        "additions": 1,
         "modifications": 0,
+        "deletions": 0
+    },
+    {
+        "id": 192906676,
+        "user": "seele365",
+        "uid": 21479309,
+        "comment": "Drawn based Bing.osm",
+        "created_at": "2026-12-06T03:42:20Z",
+        "changeset_changes_count": 20,
+        "oswm_changes_count": 1,
+        "changes_count": 20,
+        "additions": 0,
+        "modifications": 1,
         "deletions": 0
     }
 ]

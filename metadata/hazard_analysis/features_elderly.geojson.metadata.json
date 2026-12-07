@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-06T17:59:07+00:00",
+    "updated": "2026-12-07T22:58:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-06T17:52:02Z",
+      "Data Fetching": "2026-12-07T22:49:29Z",
       "Versioning Data": "2026-12-06T16:59:37Z",
-      "Data Pre-Processing": "2026-12-06T17:52:07Z",
-      "Data Quality Tool": "2026-12-06T17:52:48Z",
-      "Completeness Analysis": "2026-12-06T17:58:54Z",
-      "Statistical Charts": "2026-12-06T17:59:07Z",
+      "Data Pre-Processing": "2026-12-07T22:49:36Z",
+      "Data Quality Tool": "2026-12-07T22:50:36Z",
+      "Completeness Analysis": "2026-12-07T22:58:22Z",
+      "Statistical Charts": "2026-12-07T22:58:35Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-05T18:11:10Z",
+      "Pipeline Success": "2026-12-06T18:03:49Z",
       "Wiki check for keys": "2026-12-06T17:02:08Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-06T17:59:07+00:00",
+    "generated_at": "2026-12-07T22:58:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_elderly.geojson",
     "media_type": "application/geo+json",
     "format": "GeoJSON",
-    "byte_size": 26798925,
+    "byte_size": 26811843,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "ebf7b6947a62d1fa4337ea6f7249d7315cdbfeb0b3033ef62ccf14a8517406c4"
+      "value": "40fa8bc7d7756dad287c72828a08d98d80ee0d3f109fd5d4fda1081c2a05bf73"
     }
   },
   "links": [

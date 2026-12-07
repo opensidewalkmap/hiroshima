@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-06T17:59:07+00:00",
+    "updated": "2026-12-07T22:58:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-06T17:52:02Z",
+      "Data Fetching": "2026-12-07T22:49:29Z",
       "Versioning Data": "2026-12-06T16:59:37Z",
-      "Data Pre-Processing": "2026-12-06T17:52:07Z",
-      "Data Quality Tool": "2026-12-06T17:52:48Z",
-      "Completeness Analysis": "2026-12-06T17:58:54Z",
-      "Statistical Charts": "2026-12-06T17:59:07Z",
+      "Data Pre-Processing": "2026-12-07T22:49:36Z",
+      "Data Quality Tool": "2026-12-07T22:50:36Z",
+      "Completeness Analysis": "2026-12-07T22:58:22Z",
+      "Statistical Charts": "2026-12-07T22:58:35Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-05T18:11:10Z",
+      "Pipeline Success": "2026-12-06T18:03:49Z",
       "Wiki check for keys": "2026-12-06T17:02:08Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-06T17:59:07+00:00",
+    "generated_at": "2026-12-07T22:58:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/crossings.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 424604,
+      "byte_size": 424776,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9af3f674ee2cb318a53b6b577de38e7711bd9babfd0791eca57cdcb5b2f9934b"
+        "value": "304f00d94785330394c6232311c99be99b77cccbc8d1da29d5b8bc1cc6e3634a"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/kerbs.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 58912,
+      "byte_size": 58933,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4b67ffc0278db5ab4a5bc321266a5132fa64797801e54afdc6fce2ab1b12a82f"
+        "value": "33ec2420348957e11bcc4f3ce758426dc79c8674490bd2262c7b3cf33341b021"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1469478,
+      "byte_size": 1468909,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c5b14d03cb8897efb52109c6ed84013571d34e54423680eb143206b2fcf401f5"
+        "value": "d112a32bd57e95f458c9ef2e615ca3d61772b28b4ad04cd0b0e74ac077b07c9b"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/roads_for_completeness.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 5816491,
+      "byte_size": 5819522,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c0db2f38741ed3eb1621f7b7cf7ec056a309b3db5bf3cf4494538d9873a3355f"
+        "value": "11fe46072feb4bbd7b84fd612545a0d25d0cf43bbbd65bc2c556eeacbcf71258"
       }
     },
     {
@@ -178,10 +178,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 974591,
+      "byte_size": 974206,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "283e7abd6bd0774883eb58be1eaeb01ff97c4fadf7b7bdd771df551f02ff0343"
+        "value": "eeb1080678954ecbde9decfc8c31a44cf28d454bc875af9632714d7b2f7c5306"
       }
     }
   ],
