@@ -4,54 +4,118 @@
     <title>OSWM Watcher Changeset Activity - Hiroshima, Japan</title>
     <link>https://opensidewalkmap.github.io/hiroshima/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Hiroshima, Japan.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 21:34:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:12:58 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 192967437 by Wish_F (11 additions, 11 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192967437</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192967437&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Wish_F&quot;&gt;Wish_F&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193052605 by foldedbike (46 additions, 26 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193052605</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193052605&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/foldedbike&quot;&gt;foldedbike&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; traced Japan GSI Standard Map sidewalks. Added asphalt tag and residential street when appropriate&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 46&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 26&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193052605&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193052605&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 10:37:22 GMT</pubDate>
+        <guid isPermaLink="false">activity_193052605</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193062901 by Wish_F (8 additions, 30 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193062901</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193062901&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Wish_F&quot;&gt;Wish_F&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; 大手町周辺の地物のトレースと情報の修正・追加&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 11&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 11&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 8&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 30&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192967437&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192967437&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193062901&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193062901&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 14:37:50 GMT</pubDate>
-        <guid isPermaLink="false">activity_192967437</guid>
+        <pubDate>Wed, 09 Dec 2026 14:14:58 GMT</pubDate>
+        <guid isPermaLink="false">activity_193062901</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192971292 by Wish_F (2 additions, 0 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192971292</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192971292&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Wish_F&quot;&gt;Wish_F&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; ひろしまゲートパークの修正&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193079010 by foldedbike (27 additions, 9 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193079010</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193079010&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/foldedbike&quot;&gt;foldedbike&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Changed some road types to residential. Traced sidewalks from GSI&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 27&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 9&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193079010&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193079010&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 20:54:05 GMT</pubDate>
+        <guid isPermaLink="false">activity_193079010</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193035166 by foldedbike (21 additions, 8 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193035166</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193035166&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/foldedbike&quot;&gt;foldedbike&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; traced Japan GSI Standard Map sidewalks and roads. Added crossings for pedestrian routing. Aligned roads and added asphalt tag.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 21&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 8&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193035166&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193035166&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 00:29:24 GMT</pubDate>
+        <guid isPermaLink="false">activity_193035166</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193053738 by Wish_F (8 additions, 5 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193053738</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193053738&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Wish_F&quot;&gt;Wish_F&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; 平和大通りの自転車道、歩道の追加と修正&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 8&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 5&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193053738&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193053738&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 11:01:01 GMT</pubDate>
+        <guid isPermaLink="false">activity_193053738</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193079854 by foldedbike (2 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193079854</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193079854&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/foldedbike&quot;&gt;foldedbike&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Added weirs, realigned river using GSI&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 2&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192971292&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192971292&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193079854&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193079854&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 15:58:39 GMT</pubDate>
-        <guid isPermaLink="false">activity_192971292</guid>
+        <pubDate>Wed, 09 Dec 2026 21:24:30 GMT</pubDate>
+        <guid isPermaLink="false">activity_193079854</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192972034 by ratrun (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192972034</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192972034&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/ratrun&quot;&gt;ratrun&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; osmi routing view fixes&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193067609 by Wish_F (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193067609</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193067609&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Wish_F&quot;&gt;Wish_F&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; 大手町周辺の地物のトレースと情報の修正・追加&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192972034&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192972034&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193067609&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193067609&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 16:17:01 GMT</pubDate>
-        <guid isPermaLink="false">activity_192972034</guid>
+        <pubDate>Wed, 09 Dec 2026 16:06:26 GMT</pubDate>
+        <guid isPermaLink="false">activity_193067609</guid>
     </item>
 </channel>
 </rss>

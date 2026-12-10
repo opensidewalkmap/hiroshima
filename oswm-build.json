@@ -2,11 +2,11 @@
   "schema_version": 1,
   "build_contract": 1,
   "node": "Hiroshima, Japan",
-  "generated_at": "2026-12-08T21:34:46Z",
-  "mode": "generate",
+  "generated_at": "2026-12-10T00:12:58Z",
+  "mode": "rebuild",
   "core": {
     "repository": "kauevestena/oswm_codebase",
-    "sha": "3a3b8c5f209682d66afbcf8a93372a9cb987e518"
+    "sha": "35fe15b84b47bcaf8c306c1876087edf5f453aad"
   },
   "runtime": {
     "schema_version": 1,
