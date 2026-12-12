@@ -20,7 +20,8 @@
         ],
         "bicycle": [
             "yes",
-            "designated"
+            "designated",
+            "no"
         ],
         "footway": [
             "sidewalk"
@@ -138,10 +139,14 @@
             "designated"
         ],
         "crossing:markings": [
+            "zebra",
             "yes"
         ],
         "crossing:island": [
             "yes"
+        ],
+        "crossing:signals": [
+            "no"
         ],
         "note:ja": [
             "以前の平和大橋の歩道部分へ接続していた歩道の点字ブロック。現在は他の点字ブロックと接していないため特に危険はない。",
@@ -364,8 +369,8 @@
             "yes"
         ],
         "crossing:markings": [
-            "no",
             "zebra",
+            "no",
             "yes"
         ],
         "crossing:island": [
@@ -532,7 +537,8 @@
             "0.15",
             "0",
             "0.3",
-            "0.5"
+            "0.5",
+            "0.1"
         ],
         "layer": [
             "1"
@@ -873,6 +879,9 @@
             "yes",
             "designated"
         ],
+        "crossing:markings": [
+            "yes"
+        ],
         "crossing:island": [
             "no"
         ],
@@ -959,6 +968,7 @@
         "access": [
             "permissive",
             "yes",
+            "unknown",
             "customers"
         ],
         "bollard": [
