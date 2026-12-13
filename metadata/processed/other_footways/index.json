@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-12T02:34:22+00:00",
+    "updated": "2026-12-13T01:15:50+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-12T02:26:22Z",
+      "Data Fetching": "2026-12-13T01:08:41Z",
       "Versioning Data": "2026-12-06T16:59:37Z",
-      "Data Pre-Processing": "2026-12-12T02:26:29Z",
-      "Data Quality Tool": "2026-12-12T02:27:31Z",
-      "Completeness Analysis": "2026-12-12T02:34:08Z",
-      "Statistical Charts": "2026-12-12T02:34:22Z",
+      "Data Pre-Processing": "2026-12-13T01:08:46Z",
+      "Data Quality Tool": "2026-12-13T01:09:29Z",
+      "Completeness Analysis": "2026-12-13T01:15:38Z",
+      "Statistical Charts": "2026-12-13T01:15:50Z",
       "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-10T00:12:59Z",
+      "Pipeline Success": "2026-12-12T02:40:11Z",
       "Wiki check for keys": "2026-12-06T17:02:08Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-12T02:34:22+00:00",
+    "generated_at": "2026-12-13T01:15:50+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
@@ -121,7 +121,7 @@
       "byte_size": 87315,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c4756eeb4e76b544a2f5ee9947e3ac0dcf9129fb18ffa3f3812b6701185178b4"
+        "value": "dba0a29a973e2e86b02155515fde437dcade386d2a9f026e0c4ed0b0411723a7"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 485038,
+      "byte_size": 485051,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e583663e5df8ca4ba1d7cfb4dfb2f3aa6d2e2475b4f9de028b4b57e52673303c"
+        "value": "6eda0dd920ec55182aebf688f600b6790513105435d5dd90dc5c6e9ecb89d06c"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 120497,
+      "byte_size": 120500,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "36275194bbe2dbd4555daa8e22cc883c330fe6d023d354f8657fc3610dda3d92"
+        "value": "f0d2fe74bb71475f97b9d8fd8380b2070d2fd13d3a094dd16f6ba6662125ab7a"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1020079,
+      "byte_size": 1020082,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a48c06fad32fdb9f27a642f1155f957c56d0f654acfd7f2cdf0179d859b37c1b"
+        "value": "41d3ad16f4c3ce91963a7cd147d9a739eb17d318d0d8e31bce8aec94d1e4c22a"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 159978,
+      "byte_size": 159970,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3e19c98804382df252ef7ebc83e870fb37bccc641808ef0875a46cadb10ec416"
+        "value": "14c59abacd68a9681dc03512040b5c48dccd3a858453b1df7dc4f644ef52d011"
       }
     }
   ],
