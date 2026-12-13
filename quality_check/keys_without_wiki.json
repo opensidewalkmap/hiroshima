@@ -1,5 +1,6 @@
 {
     "sidewalks": [
+        "bridge:name:en",
         "arcade:left",
         "Bing"
     ],
@@ -15,6 +16,8 @@
         "escalator_dir",
         "disused:route",
         "hiser",
-        "bridge:name:ja-Hira"
+        "bridge:name:ja-Hira",
+        "colonnade:left",
+        "colonnade:right"
     ]
 }
