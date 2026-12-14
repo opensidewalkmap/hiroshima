@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Hiroshima, Japan",
-    "generated_at": "2026-12-13T01:09:19.809150+00:00",
+    "generated_at": "2026-12-14T00:48:18.920142+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -539,55 +539,55 @@
         "age": {
             "kind": "numeric",
             "total": 27944,
-            "known": 26863,
-            "unknown": 1081,
-            "unknownPercent": 3.87,
+            "known": 27944,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.019165,
-            "max": 22.3436,
-            "mean": 7.810245,
-            "median": 7.468857,
+            "min": 0.002738,
+            "max": 22.346338,
+            "mean": 7.494872,
+            "median": 6.877481,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 6819,
+                    "count": 7973,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 3411,
+                    "count": 3393,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 1170,
+                    "count": 1166,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 2915,
+                    "count": 2903,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 2088,
+                    "count": 2083,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 10460,
+                    "count": 10426,
                     "color": "#440154"
                 }
             ],
@@ -619,34 +619,34 @@
         "n_revs": {
             "kind": "numeric",
             "total": 27944,
-            "known": 26846,
-            "unknown": 1081,
-            "unknownPercent": 3.87,
-            "invalid": 17,
+            "known": 27926,
+            "unknown": 0,
+            "unknownPercent": 0.0,
+            "invalid": 18,
             "min": 1.0,
             "max": 26.0,
-            "mean": 1.661067,
+            "mean": 1.658741,
             "median": 1.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 26039,
+                    "count": 27084,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 775,
+                    "count": 808,
                     "color": "#51127c"
                 },
                 {
                     "label": "10–<15",
                     "lower": 10.0,
                     "upper": 15.0,
-                    "count": 23,
+                    "count": 25,
                     "color": "#832681"
                 },
                 {
