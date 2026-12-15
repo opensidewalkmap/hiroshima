@@ -65,16 +65,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-14T00:53:42+00:00",
+    "updated": "2026-12-15T06:42:49+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-13T01:08:41Z",
+      "Data Fetching": "2026-12-15T06:36:12Z",
       "Versioning Data": "2026-12-13T23:43:39Z",
-      "Data Pre-Processing": "2026-12-14T00:47:46Z",
-      "Data Quality Tool": "2026-12-14T00:48:28Z",
-      "Completeness Analysis": "2026-12-14T00:53:30Z",
-      "Statistical Charts": "2026-12-14T00:53:42Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-13T01:19:46Z",
+      "Data Pre-Processing": "2026-12-15T06:36:19Z",
+      "Data Quality Tool": "2026-12-15T06:37:16Z",
+      "Completeness Analysis": "2026-12-15T06:42:36Z",
+      "Statistical Charts": "2026-12-15T06:42:49Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-14T00:57:50Z",
       "Wiki check for keys": "2026-12-13T23:47:06Z"
     }
   },
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-14T00:53:42+00:00",
+    "generated_at": "2026-12-15T06:42:49+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -117,7 +117,7 @@
       "byte_size": 73,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a154d2321c4e237d34ea54b6b8fcae570b2f8aee81a6c7ab19d171276d8541ce"
+        "value": "967fe5e9fe92382628bff0335d0be68a51ff2c899fce0d9a80ef5ffce197d2b6"
       }
     },
     {
@@ -141,7 +141,7 @@
       "byte_size": 3425,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c9d6b8b7fd684068bf53c9cb69ca00aba2d58c159a7226c87188a9a635c2f2ed"
+        "value": "aabfcd46153f658104bab671c2c77cb12caee079cf0788fa25f1da8cb8716e88"
       }
     },
     {
@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 367,
+      "byte_size": 376,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5f5bbf8de02a57c8174367e8b276f5f2f9fd6b493e6b7b5631490f2b4ca97860"
+        "value": "5999b03f92a4b972215e26fc330c1272157b26da3a308f0f0fa8959c36438e7d"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "71beee70d44673ba86723fb8a1ce27dc76b4cd5529493fdc9916bd18d1c74dc9"
+        "value": "f351ca83a7c75802371d99bb5341af0048107c4d284f10e0b75aea2327ff3866"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 226,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0cfbc57d3ff98ef42d5fc2cc8d7c7798ba504a8d1aaa8c7c21be88518b495820"
+        "value": "2981c515ead2eccd4dbc62c92460e15a3baadea076417c8bef8f0b28696edaf0"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93566,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "83c2a97a9029501220959f87fed03fe6e4d6469c655c8ec0d70299c905152896"
+        "value": "f0cd67e3842a3423ab6f7a407e1f7bb87731edf157b0e4b99614e298a2666aa8"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 4500,
+      "byte_size": 400,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1734201fc93e1a10226df3e57d50ed7e586b7bcfcc217fb6b0dd71d88f676bd6"
+        "value": "9763e67baf4f76dc1f8f98980333833a98d2047efda7dc62a13d6d4d90af4b8b"
       }
     }
   ],

@@ -415,7 +415,14 @@
             "yes"
         ],
         "check_date:surface": [
+            "2026-12-12",
             "2023-03-18"
+        ],
+        "cycleway:surface": [
+            "asphalt"
+        ],
+        "footway:surface": [
+            "asphalt"
         ],
         "segregated": [
             "yes"
@@ -1088,7 +1095,8 @@
         "check_date:surface": [
             "2024-11-08",
             "2026-04-12",
-            "2023-03-18"
+            "2023-03-18",
+            "2026-12-12"
         ],
         "cycleway:surface": [
             "asphalt"
@@ -1344,6 +1352,9 @@
             "GSImaps/ort"
         ],
         "informal": [
+            "yes"
+        ],
+        "bicycle:signed": [
             "yes"
         ],
         "service": [

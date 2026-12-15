@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-14T00:53:42+00:00",
+    "updated": "2026-12-15T06:42:49+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-13T01:08:41Z",
+      "Data Fetching": "2026-12-15T06:36:12Z",
       "Versioning Data": "2026-12-13T23:43:39Z",
-      "Data Pre-Processing": "2026-12-14T00:47:46Z",
-      "Data Quality Tool": "2026-12-14T00:48:28Z",
-      "Completeness Analysis": "2026-12-14T00:53:30Z",
-      "Statistical Charts": "2026-12-14T00:53:42Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-13T01:19:46Z",
+      "Data Pre-Processing": "2026-12-15T06:36:19Z",
+      "Data Quality Tool": "2026-12-15T06:37:16Z",
+      "Completeness Analysis": "2026-12-15T06:42:36Z",
+      "Statistical Charts": "2026-12-15T06:42:49Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-14T00:57:50Z",
       "Wiki check for keys": "2026-12-13T23:47:06Z"
     }
   },
@@ -67,7 +67,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-14T00:53:42+00:00",
+    "generated_at": "2026-12-15T06:42:49+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/routing/slope_cache.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 4719987,
+    "byte_size": 4721784,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "63f92b3ae4311573022a2c4ac582e9e960cd990dc9e7bfabe9a3b6381749d6ea"
+      "value": "6999b04d670158c4a8815f908895c5821397aaed2c8f4d1ce72ae9590134fa88"
     }
   },
   "links": [

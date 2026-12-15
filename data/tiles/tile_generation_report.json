@@ -1,57 +1,57 @@
 {
   "sidewalks": {
     "status": "ok",
-    "source_sha256": "ef244899dee68030f732fa30f9ebfb51ae8209f3f48b4942602d33330d3129bc",
-    "filesize": 2960070,
-    "input_features": 11160,
+    "source_sha256": "b15d3d4580191c0d658f85446dfb074773e28bfd09a6ae8f79b5f2d2b4d60f98",
+    "filesize": 2961160,
+    "input_features": 11161,
     "max_zoom": 16
   },
   "crossings": {
     "status": "ok",
-    "source_sha256": "78b373a9f28b29d60d468dcaec19da626d880833c405b36d3daa4cf93fcae57a",
-    "filesize": 1511955,
-    "input_features": 6425,
+    "source_sha256": "c3524521198ab8092122f1e44e11763413f91be72754761d83d9638250b152f0",
+    "filesize": 1522357,
+    "input_features": 6426,
     "max_zoom": 16
   },
   "kerbs": {
     "status": "ok",
-    "source_sha256": "2dda6be6c615136582f3a33a13efbd73e14e182e0bd9deaa8032ed2545f7d420",
-    "filesize": 245417,
+    "source_sha256": "fc355841167e54d4c179c973bb748c7580475ec42631c8830f3430f00e01dfa3",
+    "filesize": 245632,
     "input_features": 1178,
     "max_zoom": 16
   },
   "stairways": {
     "status": "ok",
-    "source_sha256": "8b07bba2d9c01f5a026da4cc41ff25a5137b6c91238c3e48f50e1cbaefd08941",
-    "filesize": 1273059,
-    "input_features": 1342,
+    "source_sha256": "5b8101c2690d0ca1cf8bf3c7b09df15c411ea12af976074418dc5aae9e25e944",
+    "filesize": 1282176,
+    "input_features": 1344,
     "max_zoom": 16
   },
   "main_footways": {
     "status": "ok",
-    "source_sha256": "7e5512b2a3e63ec28cc643d72edecd1f3849d0288932fd8deb52af66bbfb05db",
-    "filesize": 2511667,
-    "input_features": 4423,
+    "source_sha256": "bc6fcbc2524e5389fe3b55b479c5de5b4b8a673d67e0b814787ec9af98cd4986",
+    "filesize": 2526591,
+    "input_features": 4426,
     "max_zoom": 16
   },
   "potential_footways": {
     "status": "ok",
-    "source_sha256": "c267c061e67952145e60d17f93e4ff5f02e62a08fe5e16cca4623044cb9405fe",
-    "filesize": 5759698,
-    "input_features": 3333,
+    "source_sha256": "6f1d376af28b8d1e84a259c5d553b17f39a5c82ced8785748836095586316970",
+    "filesize": 5801684,
+    "input_features": 3336,
     "max_zoom": 16
   },
   "informal_footways": {
     "status": "ok",
-    "source_sha256": "b84abb3b96ff64e0fe2b2e39edde64b7896251491bbb3f8a505b687fac9f5f6e",
-    "filesize": 547785,
+    "source_sha256": "18840f8c37a8630aaa3c8e2236e1c3fc639abf6eb2f28696aecf227dd6d76189",
+    "filesize": 550676,
     "input_features": 18,
     "max_zoom": 16
   },
   "pedestrian_areas": {
     "status": "ok",
-    "source_sha256": "d7d7940e7430eab4c70dfaa9128e886538334aba043e8a7f7c8dbc8898c6b43e",
-    "filesize": 204679,
+    "source_sha256": "aa9a8c5d679f8f0cf18e822f8c4a43b67cc39ba0f5e5bdc1a428c9aba1b04ee5",
+    "filesize": 205987,
     "input_features": 65,
     "max_zoom": 16
   }

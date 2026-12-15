@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-14T00:53:42+00:00",
+    "updated": "2026-12-15T06:42:49+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-13T01:08:41Z",
+      "Data Fetching": "2026-12-15T06:36:12Z",
       "Versioning Data": "2026-12-13T23:43:39Z",
-      "Data Pre-Processing": "2026-12-14T00:47:46Z",
-      "Data Quality Tool": "2026-12-14T00:48:28Z",
-      "Completeness Analysis": "2026-12-14T00:53:30Z",
-      "Statistical Charts": "2026-12-14T00:53:42Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-13T01:19:46Z",
+      "Data Pre-Processing": "2026-12-15T06:36:19Z",
+      "Data Quality Tool": "2026-12-15T06:37:16Z",
+      "Completeness Analysis": "2026-12-15T06:42:36Z",
+      "Statistical Charts": "2026-12-15T06:42:49Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-14T00:57:50Z",
       "Wiki check for keys": "2026-12-13T23:47:06Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-14T00:53:42+00:00",
+    "generated_at": "2026-12-15T06:42:49+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -119,10 +119,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_blind.geojson.metadata.json",
       "media_type": "application/geo+json",
       "format": "GeoJSON",
-      "byte_size": 26696288,
+      "byte_size": 26705304,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "47b4d90b35c8c3c00f59a081d48bb28fc77f579aeae54aee49a83303a595d596"
+        "value": "0b908ce1852196dc88e33b14ec04ca031f55e90ddceb97467826bf1a38de3293"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_blind.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3258148,
+      "byte_size": 3235780,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f5b81705193c0463454844f71056139f4a5e386261dc0bc0f77fb71122cdcfa0"
+        "value": "4d431a44cc5a1d95cae6f2f75b09529d1e4e191f4fa14f818900aa103fe2181e"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_elderly.geojson.metadata.json",
       "media_type": "application/geo+json",
       "format": "GeoJSON",
-      "byte_size": 26897120,
+      "byte_size": 26906134,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "471902982eafd16c694f768a4bfd148a0fc81643416ab30f140409b9e489a900"
+        "value": "e12f9ac629c002e2a45e7eb81d829e73cf7b006d331dcf36d7bfee2c1dd51728"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_elderly.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3274310,
+      "byte_size": 3252067,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3cab1c51854c97ad516df1f434da2a8f0e3e3b39c2a5dfc11be1893926e766c0"
+        "value": "96000f4bfdac06b01147f6939f8bc5c0629a28ecd00d09d5dca5fd05269d305f"
       }
     },
     {
@@ -167,10 +167,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_pedestrian.geojson.metadata.json",
       "media_type": "application/geo+json",
       "format": "GeoJSON",
-      "byte_size": 26745829,
+      "byte_size": 26754827,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5abb81badbb0c8703ba8eaa19c68161ea701a3c84bdd872b76188f14a5170c5e"
+        "value": "ba4d760365a1d44f52f0c128575344c6748524df7b2c56b118d8ea9f442e2e3a"
       }
     },
     {
@@ -179,10 +179,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_pedestrian.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3251854,
+      "byte_size": 3230001,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d33bfb2019dc613dbc1f2f349da6a1cfd9920fae4d9fd9b8cf61874dcca1c118"
+        "value": "9c6e050808a57f656b37e060a6c67570b18282772a0ee89e45c81f0c9fe28428"
       }
     },
     {
@@ -191,10 +191,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_wheelchair.geojson.metadata.json",
       "media_type": "application/geo+json",
       "format": "GeoJSON",
-      "byte_size": 26880128,
+      "byte_size": 26889154,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d487c6fc79f8d0e0ab760f27e0168db1d59e8fbc6697733bf9fb94be4973fdbe"
+        "value": "68b2192941f38d329de79d96964ea8bfec3afc22ccdd297b4eb906b6f334e318"
       }
     },
     {
@@ -203,10 +203,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_wheelchair.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3266783,
+      "byte_size": 3244746,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2f680da11c8a6f4c70a32463286e631b92d60632294a03cf5768c011ccb7b254"
+        "value": "36dbb42e74e5258f9858591cf1b5b30c2b0ecf48b09f47fe6b75aee61114890e"
       }
     },
     {
@@ -215,10 +215,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/hazard.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 26777451,
+      "byte_size": 26783961,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f4e5ce8e0f6e5e3a05b5e2f538b52eae036ba6cbac7058348ad4a4255eb7ba78"
+        "value": "222aa261c418b0e5122fdbe8733141bc4f20ff6bad8107db214bb4c7823178c2"
       }
     },
     {
@@ -242,7 +242,7 @@
       "byte_size": 3633,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "685fa0c6baf34559d6ee9c446792fc6cac1b1dbe25c15cab8fe96d2afad399f1"
+        "value": "9bf41d800d268330e2a07e996ddccb80f74ed8d8f4da29d38fbb3068e9252106"
       }
     },
     {
@@ -278,7 +278,7 @@
       "byte_size": 2079,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "573c9caee49b36a59252be5aeac40d4a6061bb6a151121244d5e521b9994caf7"
+        "value": "34f4ce9a1c2b4f8b82919de7ce0fc36a7540c87c313a167ef3de1d2faded56f3"
       }
     },
     {
@@ -338,7 +338,7 @@
       "byte_size": 130,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d5350f20b1060b38f858583378a7c6774b627b75286d7b6c2c6b7c020daafefb"
+        "value": "b2ae861b12412d8134cc8925808d9c790bb2d5ce06da3d592d98d15641dbe819"
       }
     }
   ],
