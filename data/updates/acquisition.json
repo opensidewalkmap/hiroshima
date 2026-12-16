@@ -1,9 +1,8 @@
 {
-    "provider": "geofabrik_pbf",
-    "region": "chugoku",
-    "source_url": "https://download.geofabrik.de/asia/japan/chugoku/chugoku-latest.osm.pbf",
+    "provider": "geofabrik_city_replication",
+    "source_url": "https://download.geofabrik.de/asia/japan/chugoku/updates",
+    "sequence": 3195,
+    "sha256": "6744c7b227c0727a51afcbb9581cf034165f35c0b7f1510216212fc4663c7e66",
     "snapshot_timestamp": "2026-12-15T21:21:14Z",
-    "acquired_at": "2026-12-16T04:36:53Z",
-    "sha256": "a454cb04f21dea9249c8b83862fc3a41c4819327adfcf4a998d055fb46553ea5",
-    "cache_hit": false
+    "acquired_at": "2026-12-16T15:38:44Z"
 }

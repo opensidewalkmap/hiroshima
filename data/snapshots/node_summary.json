@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Hiroshima, Japan",
-    "generated_at": "2026-12-16T04:38:50.517479+00:00",
+    "generated_at": "2026-12-16T15:39:40.564462+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",

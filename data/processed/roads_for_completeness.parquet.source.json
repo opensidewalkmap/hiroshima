@@ -1,3 +1,8 @@
 {
-    "provider": "overpass"
+    "provider": "geofabrik_city_replication",
+    "source_url": "https://download.geofabrik.de/asia/japan/chugoku/updates",
+    "sequence": 3195,
+    "sha256": "6744c7b227c0727a51afcbb9581cf034165f35c0b7f1510216212fc4663c7e66",
+    "snapshot_timestamp": "2026-12-15T21:21:14Z",
+    "acquired_at": "2026-12-16T15:40:30Z"
 }
