@@ -65,7 +65,7 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-16T15:41:40+00:00",
+    "updated": "2026-12-16T15:47:55+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-13T23:43:39Z",
@@ -73,8 +73,8 @@
       "Data Quality Tool": "2026-12-16T15:39:56Z",
       "Completeness Analysis": "2026-12-16T15:41:24Z",
       "Statistical Charts": "2026-12-16T15:41:40Z",
-      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-16T04:51:27Z",
+      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "Pipeline Success": "2026-12-16T15:47:55Z",
       "Wiki check for keys": "2026-12-13T23:47:06Z"
     }
   },
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T15:41:40+00:00",
+    "generated_at": "2026-12-16T15:47:55+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 376,
+      "byte_size": 353,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "aa6bf1082aea077e3d89940a18a2284d112c0819dea5bdbb0003da6c7bea2500"
+        "value": "37c728213d6a86ff9f6dc421a5bb3cabad406515260faf304e705281dda1990e"
       }
     },
     {
@@ -162,10 +162,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/registry.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 470,
+      "byte_size": 471,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a8654e8b235a4d8fa62b1783b933232ef319e1bf7942b1eb8b91b73c5a332b93"
+        "value": "d4fcd45ecf896713cd232675e83603a0be035cd2f448df5ff7582dd27d26483c"
       }
     },
     {
@@ -174,10 +174,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/watcher_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 276,
+      "byte_size": 275,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1e8b8650ae943da696ab2e0646993a189420ccd8325ee53ff7085f2c255b5128"
+        "value": "5ef7d357fc8545506a16b9d907892ca1c9c1b4a89be05c4ac18165584340965c"
       }
     },
     {
