@@ -2,7 +2,7 @@ name: data_daily_updating
 
 on:
   push:
-    branches: [main]
+    branches: [main, "pilot/geofabrik-rollout"]
     paths:
       - ".github/workflows/data_daily_updating.yml"
   schedule:
@@ -20,7 +20,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: oswm-node-writer-${{ github.repository }}
+  group: oswm-node-${{ github.ref == 'refs/heads/main' && 'writer' || 'geofabrik-canary' }}-${{ github.repository }}
   cancel-in-progress: false
 
 jobs:
@@ -32,4 +32,6 @@ jobs:
     with:
       mode: daily
       core_ref: main
+      replication_node: hiroshima
+      dry_run: ${{ github.ref != 'refs/heads/main' }}
       force_regeneration: ${{ github.event_name == 'push' || inputs.force_regeneration || false }}
