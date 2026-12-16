@@ -1,4 +1,9 @@
 {
-    "provider": "overpass",
-    "acquired_at": "2026-12-15T06:36:12Z"
+    "provider": "geofabrik_pbf",
+    "region": "chugoku",
+    "source_url": "https://download.geofabrik.de/asia/japan/chugoku/chugoku-latest.osm.pbf",
+    "snapshot_timestamp": "2026-12-15T21:21:14Z",
+    "acquired_at": "2026-12-16T04:36:53Z",
+    "sha256": "a454cb04f21dea9249c8b83862fc3a41c4819327adfcf4a998d055fb46553ea5",
+    "cache_hit": false
 }

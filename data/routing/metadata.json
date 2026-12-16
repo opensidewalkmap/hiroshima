@@ -1,7 +1,7 @@
 {
   "analytical_network": {
-    "byte_size": 3214336,
-    "feature_count": 26730,
+    "byte_size": 3242294,
+    "feature_count": 26731,
     "filename": "network.parquet",
     "format": "GeoParquet"
   },
@@ -28,26 +28,26 @@
     ],
     "schema_version": 2,
     "segment_count": 133103,
-    "sha256": "ed790a160ebc0a84601f04b717fe7d3f421df038a86d7254876bb287cbdd68d3",
+    "sha256": "aee4e92fdbc918ebb63a3eb92a1f7ad0695345fe22a0b7ca9d0fbbec0ca2ef5e",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
   "edge_kind_counts": {
     "crossing": 6426,
     "footway": 7799,
-    "sidewalk": 11161,
+    "sidewalk": 11162,
     "stairs": 1344
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
-  "feature_count": 26730,
-  "generated_at": "2026-12-15T06:44:09.330939+00:00",
+  "feature_count": 26731,
+  "generated_at": "2026-12-16T04:47:38.898342+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
         "0": 0,
         "1-19": 62,
         "20-39": 5921,
-        "40-59": 20517,
+        "40-59": 20518,
         "60-79": 215,
         "80-100": 15
       },
@@ -60,7 +60,7 @@
         "kerb_detectability": 184,
         "lighting": 11,
         "smoothness": 1178,
-        "surface": 16388,
+        "surface": 16389,
         "tactile_paving": 5969,
         "width": 41
       }
@@ -71,7 +71,7 @@
         "1-19": 4175,
         "20-39": 2771,
         "40-59": 19668,
-        "60-79": 115,
+        "60-79": 116,
         "80-100": 0
       },
       "maximum_grade": 78,
@@ -82,7 +82,7 @@
         "incline": 5706,
         "kerb": 1892,
         "smoothness": 1103,
-        "surface": 14826,
+        "surface": 14827,
         "width": 47
       }
     },
@@ -91,7 +91,7 @@
         "0": 1360,
         "1-19": 2919,
         "20-39": 3126,
-        "40-59": 19321,
+        "40-59": 19322,
         "60-79": 4,
         "80-100": 0
       },
@@ -104,7 +104,7 @@
         "incline": 5183,
         "kerb": 4422,
         "smoothness": 1111,
-        "surface": 14147,
+        "surface": 14148,
         "width": 48
       }
     }
@@ -113,7 +113,7 @@
   "ruleset_version": "1.2.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 26571,
+    "copernicus_glo30": 26572,
     "copernicus_glo90": 130,
     "direct_osm_numeric": 3,
     "missing": 26

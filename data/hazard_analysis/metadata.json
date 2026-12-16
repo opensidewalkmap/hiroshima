@@ -2,11 +2,11 @@
   "edge_kind_counts": {
     "crossing": 6426,
     "footway": 7799,
-    "sidewalk": 11161,
+    "sidewalk": 11162,
     "stairs": 1344
   },
-  "feature_count": 26730,
-  "generated_at": "2026-12-15T06:44:21.956786+00:00",
+  "feature_count": 26731,
+  "generated_at": "2026-12-16T04:47:53.258037+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -22,7 +22,7 @@
         "surface_ground_earth_dirt": 38
       },
       "severity_counts": {
-        "0": 17022,
+        "0": 17023,
         "1": 3114,
         "2": 3172,
         "3": 3413,
@@ -31,7 +31,7 @@
       "status_counts": {
         "hazard_detected": 9708,
         "insufficient_data": 16865,
-        "no_detected_hazard": 157
+        "no_detected_hazard": 158
       }
     },
     "elderly": {
@@ -48,7 +48,7 @@
         "uphill_over_12_5": 1879
       },
       "severity_counts": {
-        "0": 17024,
+        "0": 17025,
         "1": 29,
         "2": 3130,
         "3": 3182,
@@ -57,7 +57,7 @@
       "status_counts": {
         "hazard_detected": 9706,
         "insufficient_data": 16859,
-        "no_detected_hazard": 165
+        "no_detected_hazard": 166
       }
     },
     "pedestrian": {
@@ -74,7 +74,7 @@
         "uphill_over_12_5": 1879
       },
       "severity_counts": {
-        "0": 17054,
+        "0": 17055,
         "1": 3970,
         "2": 2341,
         "3": 3365,
@@ -83,7 +83,7 @@
       "status_counts": {
         "hazard_detected": 9676,
         "insufficient_data": 16889,
-        "no_detected_hazard": 165
+        "no_detected_hazard": 166
       }
     },
     "wheelchair": {
@@ -100,7 +100,7 @@
         "uphill_over_12_5": 3269
       },
       "severity_counts": {
-        "0": 17032,
+        "0": 17033,
         "1": 0,
         "2": 3099,
         "3": 2253,
@@ -109,7 +109,7 @@
       "status_counts": {
         "hazard_detected": 9698,
         "insufficient_data": 16867,
-        "no_detected_hazard": 165
+        "no_detected_hazard": 166
       }
     }
   },
@@ -117,7 +117,7 @@
   "ruleset_version": "0.1.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 26571,
+    "copernicus_glo30": 26572,
     "copernicus_glo90": 130,
     "direct_osm_numeric": 3,
     "missing": 26

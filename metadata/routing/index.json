@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-15T06:42:49+00:00",
+    "updated": "2026-12-16T04:45:57+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-15T06:36:12Z",
+      "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-13T23:43:39Z",
-      "Data Pre-Processing": "2026-12-15T06:36:19Z",
-      "Data Quality Tool": "2026-12-15T06:37:16Z",
-      "Completeness Analysis": "2026-12-15T06:42:36Z",
-      "Statistical Charts": "2026-12-15T06:42:49Z",
+      "Data Pre-Processing": "2026-12-16T04:38:06Z",
+      "Data Quality Tool": "2026-12-16T04:39:06Z",
+      "Completeness Analysis": "2026-12-16T04:45:44Z",
+      "Statistical Charts": "2026-12-16T04:45:57Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-14T00:57:50Z",
+      "Pipeline Success": "2026-12-15T06:47:50Z",
       "Wiki check for keys": "2026-12-13T23:47:06Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-15T06:42:49+00:00",
+    "generated_at": "2026-12-16T04:45:57+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -122,7 +122,7 @@
       "byte_size": 2953,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1931338543e008bef6bd4aefdc2049d2880c8dde6b2ca3fb3f1239cbca323e20"
+        "value": "6276584afea970dad96b55807e2d484d928c09c52f1c7dc4c9962169196db4c9"
       }
     },
     {
@@ -134,7 +134,7 @@
       "byte_size": 9627928,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ed790a160ebc0a84601f04b717fe7d3f421df038a86d7254876bb287cbdd68d3"
+        "value": "aee4e92fdbc918ebb63a3eb92a1f7ad0695345fe22a0b7ca9d0fbbec0ca2ef5e"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3214336,
+      "byte_size": 3242294,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "119f78454425256866e8c987662fffad28bc92e22d6fd7a3819ca830da648791"
+        "value": "8bce90f4e4dca9ab5b78fb43ebf1c96d3fe7ba8c6bf9ef8d9c0c2cf8e08b47a8"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 3513793,
+      "byte_size": 3513815,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a14851036b6fa89a17530314ca53fd87c20393a10508f6a9df767b0d6c41ced1"
+        "value": "008d6cedfd6a2471a86d0ff372ee0e3d2831f6be7d8abd8e08d5d528fac53ea0"
       }
     },
     {
@@ -170,7 +170,7 @@
       "byte_size": 3922,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ebee46510aa524b84e7644c3850667c34f1d0116aa2f4eb06729654ff5fa45ea"
+        "value": "cd7239937330b9a66333f5154a2ee170b7c70c0714696a7fea47f3cd850c95c3"
       }
     },
     {
@@ -179,10 +179,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/routing/slope_cache.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 4721784,
+      "byte_size": 4721955,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6999b04d670158c4a8815f908895c5821397aaed2c8f4d1ce72ae9590134fa88"
+        "value": "4d53718f47115c889058a8b208783c178d1cebe90635b5af3d6858a8420b6c17"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 218,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "dfc5db42f4c8c9f2760ac22f94b072c73b61d6a964df91ed4d3c6d7fc885ae46"
+        "value": "f184eac9862f4659a15ca498f6888751f6abe8f37698581fd798f9c28d9a715d"
       }
     }
   ],

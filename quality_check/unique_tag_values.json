@@ -148,6 +148,12 @@
         "crossing:signals": [
             "no"
         ],
+        "wheelchair": [
+            "yes"
+        ],
+        "area": [
+            "yes"
+        ],
         "note:ja": [
             "以前の平和大橋の歩道部分へ接続していた歩道の点字ブロック。現在は他の点字ブロックと接していないため特に危険はない。",
             "以前の平和大橋の歩道部分へ接続していた点字ブロック付きの歩道。現在(2019-11-23確認)もコントラストは低いが点字ブロックは存在しており、設置されている障害物にぶつかる恐れあり。"
@@ -157,10 +163,10 @@
             "arcade",
             "no"
         ],
-        "noname": [
-            "yes"
+        "construction": [
+            "footway"
         ],
-        "wheelchair": [
+        "noname": [
             "yes"
         ],
         "surface": [
@@ -197,9 +203,6 @@
         "bridge": [
             "yes"
         ],
-        "area": [
-            "yes"
-        ],
         "check_date:surface": [
             "2024-11-08",
             "2023-03-18",
@@ -217,13 +220,13 @@
             "no",
             "yes"
         ],
-        "name:fr": [
-            "Passerelle piétonne nord du pont Motoyasu",
-            "Passerelle piétonne sud du pont Motoyasu"
-        ],
         "name:ja-Latn": [
             "Motoanbashi Kita hodō",
             "Motoanbashi minami hodō"
+        ],
+        "name:fr": [
+            "Passerelle piétonne nord du pont Motoyasu",
+            "Passerelle piétonne sud du pont Motoyasu"
         ],
         "incline": [
             "up",
@@ -252,9 +255,6 @@
         ],
         "bridge:name:en": [
             "Sakae Bridge"
-        ],
-        "construction": [
-            "footway"
         ],
         "arcade:left": [
             "open"
@@ -381,14 +381,17 @@
             "no",
             "yes"
         ],
+        "note": [
+            "歩行者用信号機に自転車の表記が削除されていたため"
+        ],
+        "area": [
+            "yes"
+        ],
         "note:ja": [
             "以前は、unmarked だった様だ。"
         ],
         "noname": [
             "yes"
-        ],
-        "note": [
-            "歩行者用信号機に自転車の表記が削除されていたため"
         ],
         "surface": [
             "asphalt",
@@ -409,9 +412,6 @@
             "1"
         ],
         "bridge": [
-            "yes"
-        ],
-        "area": [
             "yes"
         ],
         "check_date:surface": [
@@ -504,8 +504,22 @@
         "crossing:signals": [
             "no"
         ],
+        "note": [
+            "点状警告ブロックが横断歩道の向きではなく歩道の縁石に沿う向きに設置されており視覚障害者に渡る向きを誤解させる可能性がある",
+            "縁石は、横断歩道の範囲で低い所と高いところがある"
+        ],
         "barrier": [
             "kerb"
+        ],
+        "wheelchair": [
+            "no",
+            "yes"
+        ],
+        "area": [
+            "yes"
+        ],
+        "public_transport": [
+            "platform"
         ],
         "covered": [
             "yes"
@@ -524,18 +538,7 @@
         "check_date:tactile_paving": [
             "2023-03-18"
         ],
-        "note": [
-            "点状警告ブロックが横断歩道の向きではなく歩道の縁石に沿う向きに設置されており視覚障害者に渡る向きを誤解させる可能性がある",
-            "縁石は、横断歩道の範囲で低い所と高いところがある"
-        ],
-        "wheelchair": [
-            "no",
-            "yes"
-        ],
         "railway": [
-            "platform"
-        ],
-        "public_transport": [
             "platform"
         ],
         "height": [
@@ -549,9 +552,6 @@
         ],
         "layer": [
             "1"
-        ],
-        "area": [
-            "yes"
         ],
         "landuse": [
             "grass",
@@ -896,9 +896,41 @@
             "国道433号",
             "広島市民球場"
         ],
+        "note": [
+            "歩行者用青時間延長押しボタン",
+            "歩行者用青時間延長押しボタンのみあり",
+            "国道433号の旧道(工事中でも歩行者・自転車通行可)",
+            "休止中"
+        ],
         "barrier": [
             "bollard",
             "gate"
+        ],
+        "wheelchair": [
+            "yes",
+            "no"
+        ],
+        "area": [
+            "yes"
+        ],
+        "name:ja-Hira": [
+            "あおさきだい6ふみきり",
+            "ごもんばし",
+            "びっちゅうはし",
+            "ながとろほどうきょう",
+            "みすじほどうきょう",
+            "ぴーすぷろむなーど",
+            "おながはし",
+            "りゅうもんばし",
+            "そらいばし",
+            "ようりゅうきょう"
+        ],
+        "operator": [
+            "アクアネット広島",
+            "株式会社アクアネットサービス",
+            "瀬戸内シーライン株式会社",
+            "ファーストビーチ",
+            "石崎汽船・瀬戸内海汽船"
         ],
         "note:ja": [
             "「歩行者用 押しボタン」, 「歩行者用 青時間延長押しボタン」の2つのボタンあり",
@@ -915,16 +947,6 @@
         ],
         "noname": [
             "yes"
-        ],
-        "note": [
-            "歩行者用青時間延長押しボタン",
-            "歩行者用青時間延長押しボタンのみあり",
-            "国道433号の旧道(工事中でも歩行者・自転車通行可)",
-            "休止中"
-        ],
-        "wheelchair": [
-            "yes",
-            "no"
         ],
         "surface": [
             "paving_stones",
@@ -957,18 +979,6 @@
         "motorcar": [
             "no"
         ],
-        "name:ja-Hira": [
-            "あおさきだい6ふみきり",
-            "ごもんばし",
-            "びっちゅうはし",
-            "ながとろほどうきょう",
-            "みすじほどうきょう",
-            "ぴーすぷろむなーど",
-            "おながはし",
-            "りゅうもんばし",
-            "そらいばし",
-            "ようりゅうきょう"
-        ],
         "railway": [
             "crossing"
         ],
@@ -986,13 +996,6 @@
         ],
         "material": [
             "stone"
-        ],
-        "operator": [
-            "アクアネット広島",
-            "株式会社アクアネットサービス",
-            "瀬戸内シーライン株式会社",
-            "ファーストビーチ",
-            "石崎汽船・瀬戸内海汽船"
         ],
         "height": [
             "0.5",
@@ -1084,9 +1087,6 @@
             "yes",
             "covered"
         ],
-        "area": [
-            "yes"
-        ],
         "source:ja": [
             "国土画像情報（カラー空中写真）国土計画局",
             "GSImaps/ort",
@@ -1138,13 +1138,6 @@
             "Plaza Gate Park",
             "Paseo de la Paz"
         ],
-        "name:fr": [
-            "Pont Mikado",
-            "Pont arc-en-ciel",
-            "Pont Ryūmon",
-            "Pont Sorai",
-            "Pont Yōryū"
-        ],
         "name:ja-Latn": [
             "Gomonbashi",
             "Kokō-kyō",
@@ -1153,11 +1146,39 @@
             "Sōrai-bashi",
             "Yōryū-kyō"
         ],
+        "wikidata": [
+            "Q23476",
+            "Q11479447",
+            "Q11547459"
+        ],
+        "wikipedia": [
+            "ja:相生橋"
+        ],
+        "name:fr": [
+            "Pont Mikado",
+            "Pont arc-en-ciel",
+            "Pont Ryūmon",
+            "Pont Sorai",
+            "Pont Yōryū"
+        ],
         "bridge:structure": [
             "humpback"
         ],
         "embankment": [
             "yes"
+        ],
+        "handrail": [
+            "yes",
+            "no"
+        ],
+        "incline": [
+            "up",
+            "down",
+            "0%",
+            "28°"
+        ],
+        "name:ja_rm": [
+            "JONAN CHIKADO"
         ],
         "handrail:center": [
             "yes",
@@ -1168,12 +1189,6 @@
         ],
         "handrail:right": [
             "yes"
-        ],
-        "incline": [
-            "up",
-            "down",
-            "0%",
-            "28°"
         ],
         "step_count": [
             "13",
@@ -1235,11 +1250,6 @@
             "岡の下川水門橋",
             "尾長橋"
         ],
-        "wikidata": [
-            "Q23476",
-            "Q11479447",
-            "Q11547459"
-        ],
         "check_date": [
             "2026-03-18",
             "2026-03-22",
@@ -1288,22 +1298,18 @@
             "mountain_hiking",
             "hiking"
         ],
-        "trail_visibility": [
-            "good",
-            "intermediate",
-            "bad"
-        ],
-        "name:ja_rm": [
-            "JONAN CHIKADO"
-        ],
-        "handrail": [
-            "yes",
-            "no"
+        "informal": [
+            "yes"
         ],
         "ramp": [
             "no",
             "separate",
             "yes"
+        ],
+        "trail_visibility": [
+            "good",
+            "intermediate",
+            "bad"
         ],
         "abutters": [
             "retail"
@@ -1351,9 +1357,6 @@
         "hiser": [
             "GSImaps/ort"
         ],
-        "informal": [
-            "yes"
-        ],
         "bicycle:signed": [
             "yes"
         ],
@@ -1378,6 +1381,9 @@
         "colonnade:right": [
             "open"
         ],
+        "area:highway": [
+            "footway"
+        ],
         "type": [
             "multipolygon"
         ],
@@ -1398,12 +1404,6 @@
         ],
         "roof:colour": [
             "#8e9e9b"
-        ],
-        "wikipedia": [
-            "ja:相生橋"
-        ],
-        "area:highway": [
-            "footway"
         ]
     }
 }
