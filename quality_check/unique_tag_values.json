@@ -378,8 +378,8 @@
             "yes"
         ],
         "crossing:signals": [
-            "no",
-            "yes"
+            "yes",
+            "no"
         ],
         "note": [
             "歩行者用信号機に自転車の表記が削除されていたため"
