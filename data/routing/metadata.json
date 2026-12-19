@@ -28,7 +28,7 @@
     ],
     "schema_version": 2,
     "segment_count": 133131,
-    "sha256": "a9dbe9201c8f630e455e4afff7114e1ca8352838bda541ba197f690e1b21353c",
+    "sha256": "737308f281bf3481969aca52a1a25374ad7f4ddecdc32410eff70acfb2d715b1",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
@@ -40,7 +40,7 @@
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
   "feature_count": 26739,
-  "generated_at": "2026-12-18T15:48:42.905034+00:00",
+  "generated_at": "2026-12-19T15:04:23.390099+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
