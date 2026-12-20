@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T15:02:38+00:00",
+    "updated": "2026-12-20T14:23:00+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-18T21:21:19Z",
-      "Versioning Data": "2026-12-13T23:43:39Z",
-      "Data Pre-Processing": "2026-12-19T14:59:50Z",
-      "Data Quality Tool": "2026-12-19T15:00:53Z",
+      "Versioning Data": "2026-12-20T14:20:02Z",
+      "Data Pre-Processing": "2026-12-20T14:20:06Z",
+      "Data Quality Tool": "2026-12-20T14:20:12Z",
       "Completeness Analysis": "2026-12-19T15:02:23Z",
-      "Statistical Charts": "2026-12-19T15:02:38Z",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-18T15:52:26Z",
-      "Wiki check for keys": "2026-12-13T23:47:06Z"
+      "Statistical Charts": "2026-12-20T14:20:18Z",
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-19T15:09:26Z",
+      "Wiki check for keys": "2026-12-20T14:23:00Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T15:02:38+00:00",
+    "generated_at": "2026-12-20T14:23:00+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -115,18 +115,6 @@
   "assets": [
     {
       "title": "Features Blind",
-      "resource": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_blind.geojson",
-      "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_blind.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 26713711,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "cbbea4147ba3c4b52d51da610146230fdefce87d8c75a42432d7f1759c64eb05"
-      }
-    },
-    {
-      "title": "Features Blind",
       "resource": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_blind.parquet",
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_blind.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
@@ -135,18 +123,6 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "657efba0544e9a0fcbae4cbe8374539fb9a5bbda2db442bc4e2abf53b21be276"
-      }
-    },
-    {
-      "title": "Features Elderly",
-      "resource": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_elderly.geojson",
-      "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_elderly.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 26914586,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "842390ff028e38b2c99c603d694a535dd740fbce633e2d2f157c1ca6b0f4c7b2"
       }
     },
     {
@@ -163,18 +139,6 @@
     },
     {
       "title": "Features Pedestrian",
-      "resource": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_pedestrian.geojson",
-      "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_pedestrian.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 26763215,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "742667bd0f1aa2282fd725064c9247b89cb7cec3eb2ca114048490e8285c924b"
-      }
-    },
-    {
-      "title": "Features Pedestrian",
       "resource": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_pedestrian.parquet",
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_pedestrian.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
@@ -183,18 +147,6 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "4d00b4b3046a0ca75bac55fa5d38caf0082c7f3bfcb2986536fd6ec92738df68"
-      }
-    },
-    {
-      "title": "Features Wheelchair",
-      "resource": "https://opensidewalkmap.github.io/hiroshima/data/hazard_analysis/features_wheelchair.geojson",
-      "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/hazard_analysis/features_wheelchair.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 26897560,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "a32debfed4b23fb92c8433fd6735da4e155399aefad5eb075110f46dea0b7f84"
       }
     },
     {

@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T15:02:38+00:00",
+    "updated": "2026-12-20T14:23:00+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-18T21:21:19Z",
-      "Versioning Data": "2026-12-13T23:43:39Z",
-      "Data Pre-Processing": "2026-12-19T14:59:50Z",
-      "Data Quality Tool": "2026-12-19T15:00:53Z",
+      "Versioning Data": "2026-12-20T14:20:02Z",
+      "Data Pre-Processing": "2026-12-20T14:20:06Z",
+      "Data Quality Tool": "2026-12-20T14:20:12Z",
       "Completeness Analysis": "2026-12-19T15:02:23Z",
-      "Statistical Charts": "2026-12-19T15:02:38Z",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-18T15:52:26Z",
-      "Wiki check for keys": "2026-12-13T23:47:06Z"
+      "Statistical Charts": "2026-12-20T14:20:18Z",
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-19T15:09:26Z",
+      "Wiki check for keys": "2026-12-20T14:23:00Z"
     }
   },
   "lineage": {
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T15:02:38+00:00",
+    "generated_at": "2026-12-20T14:23:00+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/hiroshima/data/processed/crossings.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 428153,
+    "byte_size": 427462,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "5a635339b401c16ac31d1a283b3d3ef372cbf297c28497576c42e93e7a4ad99d"
+      "value": "8ec8704a2849aba9cfccae369fc85f12b2078c782d67432455adf24122368580"
     }
   },
   "links": [
