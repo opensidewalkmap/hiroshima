@@ -378,8 +378,8 @@
             "yes"
         ],
         "crossing:signals": [
-            "yes",
-            "no"
+            "no",
+            "yes"
         ],
         "note": [
             "歩行者用信号機に自転車の表記が削除されていたため"
@@ -1361,7 +1361,8 @@
             "yes"
         ],
         "service": [
-            "parking_aisle"
+            "parking_aisle",
+            "alley"
         ],
         "bridge:name:ja-Hira": [
             "おかのしたかわすいもんきょう"

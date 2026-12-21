@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T14:23:00+00:00",
+    "updated": "2026-12-21T18:55:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T14:20:02Z",
-      "Data Pre-Processing": "2026-12-20T14:20:06Z",
-      "Data Quality Tool": "2026-12-20T14:20:12Z",
-      "Completeness Analysis": "2026-12-19T15:02:23Z",
-      "Statistical Charts": "2026-12-20T14:20:18Z",
+      "Data Pre-Processing": "2026-12-21T18:53:52Z",
+      "Data Quality Tool": "2026-12-21T18:54:34Z",
+      "Completeness Analysis": "2026-12-21T18:55:23Z",
+      "Statistical Charts": "2026-12-21T18:55:35Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-19T15:09:26Z",
       "Wiki check for keys": "2026-12-20T14:23:00Z"
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:23:00+00:00",
+    "generated_at": "2026-12-21T18:55:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/informal_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 87847,
+      "byte_size": 87849,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "14f8dba2bbdd490e2c0ba0b342d1916e11c3a1d7011cec0bb3cb59822fb6b709"
+        "value": "9187be0ee78562f7dc1d87ff812890f387a8782029b96cfc72da9038cced55aa"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 486327,
+      "byte_size": 486037,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e27890503b52026626618a7b066b88b0156d6fe54fad0287f2c52b53b1e79c41"
+        "value": "a20005b0f9eef2a6e765e4c059bf3a314ac9062de3b4173b8cf262cf39b68c0e"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 121068,
+      "byte_size": 121069,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bc2e040dd09cd82cce072c63b8c28e245d11ad1dfaa879cbc0482974b98b75f4"
+        "value": "05eacc767377ab5e851702ccf2f9bf982b1706321092f7f2ce6dad08f64e11b7"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1021969,
+      "byte_size": 1021898,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "70801e24722bbac0ff0182a4e8c014b3ade4b55f306b67d12a7c90eb0827783d"
+        "value": "d36cd6018c422f8da1e56b2b9e88665423eea71295f1d17095794a288cfc8216"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 161222,
+      "byte_size": 161333,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "dcba581903ca0d6e60c371b32bdad5aa61ec8738c88ed05702d7c78fac858713"
+        "value": "111b59c563ac1349b11e6f764d3e402c3f75bf034ae7823f87b025b6e96c05cf"
       }
     }
   ],

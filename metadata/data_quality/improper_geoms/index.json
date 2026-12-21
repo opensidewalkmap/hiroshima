@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T14:23:00+00:00",
+    "updated": "2026-12-21T18:55:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T14:20:02Z",
-      "Data Pre-Processing": "2026-12-20T14:20:06Z",
-      "Data Quality Tool": "2026-12-20T14:20:12Z",
-      "Completeness Analysis": "2026-12-19T15:02:23Z",
-      "Statistical Charts": "2026-12-20T14:20:18Z",
+      "Data Pre-Processing": "2026-12-21T18:53:52Z",
+      "Data Quality Tool": "2026-12-21T18:54:34Z",
+      "Completeness Analysis": "2026-12-21T18:55:23Z",
+      "Statistical Charts": "2026-12-21T18:55:35Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-19T15:09:26Z",
       "Wiki check for keys": "2026-12-20T14:23:00Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:23:00+00:00",
+    "generated_at": "2026-12-21T18:55:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -122,7 +122,7 @@
       "byte_size": 12792,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2b0726a971e2a5dd46dc4b043b7d54da79f10f7a1b5db7504082f0408caee885"
+        "value": "728f2585dda1cf8ab264a1ba8ef45502f6c061190ede5580a342d80763d2c555"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/data_quality/improper_geoms/kerbs_improper_geoms.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 98908,
+      "byte_size": 102507,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1ebb5bfe50bf791c6fd044ad1b3eb8e5a4c73b57d290a4fdb3b144fa08a959c9"
+        "value": "63fd9da466a288274934275f8282210b465094268e781f27b268de15ed877254"
       }
     },
     {
@@ -146,7 +146,7 @@
       "byte_size": 13002,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e01978a66723981fd3e2b8a8472f8f12887dfa50eac9d441610edf8aec91e034"
+        "value": "5d2456256c466cf653a12e790dd7f6cbcb21c8cecc98cb3826af9b7c90f6d3fc"
       }
     }
   ],
