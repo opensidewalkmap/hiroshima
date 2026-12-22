@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-21T18:55:35+00:00",
+    "updated": "2026-12-22T16:43:57+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-20T21:21:20Z",
+      "Data Fetching": "2026-12-21T21:22:51Z",
       "Versioning Data": "2026-12-20T14:20:02Z",
-      "Data Pre-Processing": "2026-12-21T18:53:52Z",
-      "Data Quality Tool": "2026-12-21T18:54:34Z",
-      "Completeness Analysis": "2026-12-21T18:55:23Z",
-      "Statistical Charts": "2026-12-21T18:55:35Z",
+      "Data Pre-Processing": "2026-12-22T16:41:42Z",
+      "Data Quality Tool": "2026-12-22T16:42:35Z",
+      "Completeness Analysis": "2026-12-22T16:43:44Z",
+      "Statistical Charts": "2026-12-22T16:43:57Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-19T15:09:26Z",
+      "Pipeline Success": "2026-12-21T18:59:33Z",
       "Wiki check for keys": "2026-12-20T14:23:00Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-21T18:55:35+00:00",
+    "generated_at": "2026-12-22T16:43:57+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -242,7 +242,7 @@
       "byte_size": 3633,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "37a9bfe3536a34d46f364745f9718caa1143d1f8d3b200844b6f1e37f7428cfc"
+        "value": "0da3df05c5bf19eb81438684e7de2c952547c4dadaef0dda34927d7f3547a770"
       }
     },
     {
@@ -278,7 +278,7 @@
       "byte_size": 2079,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bc874ed92ee432dbbf62d746ff2514d05258cb8be5b79b23e59c2278f0910fd1"
+        "value": "c0491959a5a0832e59cbc85e992b66b6c0787b368f2dffb785657a890ca158d5"
       }
     },
     {
