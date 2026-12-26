@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-24T16:27:16+00:00",
+    "updated": "2026-12-26T15:44:28+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-23T21:21:27Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
       "Versioning Data": "2026-12-20T14:20:02Z",
-      "Data Pre-Processing": "2026-12-24T16:25:36Z",
-      "Data Quality Tool": "2026-12-24T16:26:15Z",
-      "Completeness Analysis": "2026-12-24T16:27:04Z",
-      "Statistical Charts": "2026-12-24T16:27:16Z",
+      "Data Pre-Processing": "2026-12-26T15:41:45Z",
+      "Data Quality Tool": "2026-12-26T15:42:46Z",
+      "Completeness Analysis": "2026-12-26T15:44:14Z",
+      "Statistical Charts": "2026-12-26T15:44:28Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-23T16:36:57Z",
+      "Pipeline Success": "2026-12-24T16:30:28Z",
       "Wiki check for keys": "2026-12-20T14:23:00Z"
     }
   },
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-24T16:27:16+00:00",
+    "generated_at": "2026-12-26T15:44:28+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -242,7 +242,7 @@
       "byte_size": 3633,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "202693707cd137e2e51ff3c21f43b6b0557bc87c44dafd3662ddaa8f81861ca2"
+        "value": "d0ea06d96c2a77c2fe278242cd930e0b27f7f3633f97ab8d3951fc6d005a066d"
       }
     },
     {
@@ -278,7 +278,7 @@
       "byte_size": 2079,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "634c7d654b0e19bb310b93a292267695fa5223b70a9e2176a841353ea27b0c50"
+        "value": "ab721839270b7a53d517a90cc34a635c6d78c8ec93e4fab8fbfabe3e3d8d5ef4"
       }
     },
     {

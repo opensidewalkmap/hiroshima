@@ -33,7 +33,7 @@
   "identifier": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/index.json",
   "resource_type": "collection",
   "title": "Hiroshima, Japan — Update and version history",
-  "abstract": "Refresh status, OSM changeset monitoring, and feature-version history. This collection mirrors data/updates without changing the source data directory.",
+  "abstract": "Refresh status, archived changeset activity, and feature-version history. This collection mirrors data/updates without changing the source data directory.",
   "language": "en",
   "responsible_parties": [
     {
@@ -65,25 +65,25 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-24T16:27:16+00:00",
+    "updated": "2026-12-26T15:44:28+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-23T21:21:27Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
       "Versioning Data": "2026-12-20T14:20:02Z",
-      "Data Pre-Processing": "2026-12-24T16:25:36Z",
-      "Data Quality Tool": "2026-12-24T16:26:15Z",
-      "Completeness Analysis": "2026-12-24T16:27:04Z",
-      "Statistical Charts": "2026-12-24T16:27:16Z",
+      "Data Pre-Processing": "2026-12-26T15:41:45Z",
+      "Data Quality Tool": "2026-12-26T15:42:46Z",
+      "Completeness Analysis": "2026-12-26T15:44:14Z",
+      "Statistical Charts": "2026-12-26T15:44:28Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-23T16:36:57Z",
+      "Pipeline Success": "2026-12-24T16:30:28Z",
       "Wiki check for keys": "2026-12-20T14:23:00Z"
     }
   },
   "lineage": {
-    "process_description": "Generated from node workflow executions and OpenStreetMap history services.",
+    "process_description": "Generated from node workflows, acquisition records, and OpenStreetMap feature versions.",
     "sources": [
       "OpenStreetMap",
-      "ohsome API",
-      "OSWM workflows"
+      "OSWM workflows",
+      "Geofabrik"
     ]
   },
   "quality": {
@@ -98,11 +98,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-24T16:27:16+00:00",
+    "generated_at": "2026-12-26T15:44:28+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -117,7 +117,7 @@
       "byte_size": 323,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7392ecbb6ae1c9cb7b88ad52667d6f92a05f1d7c0811240c884a7e3d5f1ae9a4"
+        "value": "dc43a4f8c07350b9863a1c3f86307d7dd30419bf88cabc01f6012922aaebfb62"
       }
     },
     {
@@ -141,7 +141,7 @@
       "byte_size": 3425,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "343cb85daf6bd9e9de6e6ec67876be5400e2afa1256ab8afc5bbd696b022cd7c"
+        "value": "fab5c8ab28add710d065abd8113f252b490ff38494c661f0960b3f98e77ae8a4"
       }
     },
     {
@@ -153,7 +153,7 @@
       "byte_size": 377,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "19fd8fba4bda38d3bf140932d1a04a2c3fac6cd32be06eeff29e82a25bd5c514"
+        "value": "13c61663be35974d5eadd67a8e3fee315d5713d57d89ddb8c6703469dca26793"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "88133c2f70dc59838ea6426efe1e4d50f9050d5e054b925932ff854c10d2ff5f"
+        "value": "4068e7fc02ff5e1414698daf1ab4f219a6883a1c1ef2dea0e36e474d2088f54b"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 275,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "81453c91b87810cefbf36431446a5f9b527d49aa98f261aefff48259749d79fc"
+        "value": "5229ca816283c1a0095bf3ebb1b2b890b28799041187c9b5644e66387d67cca7"
       }
     },
     {

@@ -18,7 +18,7 @@
   "identifier": "https://opensidewalkmap.github.io/hiroshima/metadata/updates/registry.json.metadata.json",
   "resource_type": "dataset",
   "title": "Hiroshima, Japan — Registry",
-  "abstract": "Refresh status, OSM changeset monitoring, and feature-version history. This record describes the JSON distribution at data/updates/registry.json.",
+  "abstract": "Refresh status, archived changeset activity, and feature-version history. This record describes the JSON distribution at data/updates/registry.json.",
   "language": "en",
   "responsible_parties": [
     {
@@ -34,25 +34,25 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-24T16:27:16+00:00",
+    "updated": "2026-12-26T15:44:28+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-23T21:21:27Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
       "Versioning Data": "2026-12-20T14:20:02Z",
-      "Data Pre-Processing": "2026-12-24T16:25:36Z",
-      "Data Quality Tool": "2026-12-24T16:26:15Z",
-      "Completeness Analysis": "2026-12-24T16:27:04Z",
-      "Statistical Charts": "2026-12-24T16:27:16Z",
+      "Data Pre-Processing": "2026-12-26T15:41:45Z",
+      "Data Quality Tool": "2026-12-26T15:42:46Z",
+      "Completeness Analysis": "2026-12-26T15:44:14Z",
+      "Statistical Charts": "2026-12-26T15:44:28Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-23T16:36:57Z",
+      "Pipeline Success": "2026-12-24T16:30:28Z",
       "Wiki check for keys": "2026-12-20T14:23:00Z"
     }
   },
   "lineage": {
-    "process_description": "Generated from node workflow executions and OpenStreetMap history services.",
+    "process_description": "Generated from node workflows, acquisition records, and OpenStreetMap feature versions.",
     "sources": [
       "OpenStreetMap",
-      "ohsome API",
-      "OSWM workflows"
+      "OSWM workflows",
+      "Geofabrik"
     ]
   },
   "quality": {
@@ -67,11 +67,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-24T16:27:16+00:00",
+    "generated_at": "2026-12-26T15:44:28+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -85,7 +85,7 @@
     "byte_size": 470,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "88133c2f70dc59838ea6426efe1e4d50f9050d5e054b925932ff854c10d2ff5f"
+      "value": "4068e7fc02ff5e1414698daf1ab4f219a6883a1c1ef2dea0e36e474d2088f54b"
     }
   },
   "links": [

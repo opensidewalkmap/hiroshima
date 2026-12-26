@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Hiroshima, Japan",
-    "generated_at": "2026-12-24T16:26:07.748514+00:00",
+    "generated_at": "2026-12-26T15:42:30.753144+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -543,30 +543,30 @@
             "unknown": 23,
             "unknownPercent": 0.08,
             "invalid": 0,
-            "min": 0.010951,
-            "max": 22.373717,
-            "mean": 7.506807,
-            "median": 6.893908,
+            "min": 0.016427,
+            "max": 22.379192,
+            "mean": 7.512283,
+            "median": 6.899384,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 8017,
+                    "count": 8014,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 3354,
+                    "count": 3318,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 1190,
+                    "count": 1229,
                     "color": "#21918c"
                 },
                 {
