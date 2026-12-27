@@ -73,6 +73,7 @@
         "width",
         "lit",
         "layer",
+        "oneway",
         "bridge",
         "check_date:surface",
         "cycleway:surface",

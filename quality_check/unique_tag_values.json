@@ -396,7 +396,8 @@
         "surface": [
             "asphalt",
             "paving_stones",
-            "sett"
+            "sett",
+            "paved"
         ],
         "access": [
             "customers"
@@ -410,6 +411,9 @@
         ],
         "layer": [
             "1"
+        ],
+        "oneway": [
+            "no"
         ],
         "bridge": [
             "yes"
@@ -425,7 +429,8 @@
             "asphalt"
         ],
         "segregated": [
-            "yes"
+            "yes",
+            "no"
         ],
         "smoothness": [
             "good",
