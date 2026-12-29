@@ -1,8 +1,8 @@
 {
     "provider": "geofabrik_city_replication",
     "source_url": "https://download.geofabrik.de/asia/japan/chugoku/updates",
-    "sequence": 3207,
-    "sha256": "943e8ed9d3a6a8c395779e3c8e4f0f10b1422c4bcbd40cbaa866ce765d1e06d9",
-    "snapshot_timestamp": "2026-12-27T21:21:36Z",
-    "acquired_at": "2026-12-28T20:00:49Z"
+    "sequence": 3208,
+    "sha256": "ceb9f629f799f7c17eedd77c722659f83081b8b0ba8bd678b33bb044d9445236",
+    "snapshot_timestamp": "2026-12-28T21:21:02Z",
+    "acquired_at": "2026-12-29T17:12:14Z"
 }

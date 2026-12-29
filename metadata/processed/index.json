@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-28T20:03:47+00:00",
+    "updated": "2026-12-29T17:15:22+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-27T21:21:36Z",
+      "Data Fetching": "2026-12-28T21:21:02Z",
       "Versioning Data": "2026-12-27T15:17:09Z",
-      "Data Pre-Processing": "2026-12-28T20:00:58Z",
-      "Data Quality Tool": "2026-12-28T20:02:01Z",
-      "Completeness Analysis": "2026-12-28T20:03:32Z",
-      "Statistical Charts": "2026-12-28T20:03:47Z",
+      "Data Pre-Processing": "2026-12-29T17:12:23Z",
+      "Data Quality Tool": "2026-12-29T17:13:30Z",
+      "Completeness Analysis": "2026-12-29T17:15:02Z",
+      "Statistical Charts": "2026-12-29T17:15:22Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-27T16:09:38Z",
+      "Pipeline Success": "2026-12-28T20:09:42Z",
       "Wiki check for keys": "2026-12-27T15:20:02Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-28T20:03:47+00:00",
+    "generated_at": "2026-12-29T17:15:22+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/crossings.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 428463,
+      "byte_size": 428492,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e2d92f274673224f9abb64b9d923f13403f38633c71902baf06e14e2c0f00f5b"
+        "value": "4a70480b76cc08b74810e03fdf69dadd623b79374498558a82f1fed1ef9f876e"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/kerbs.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 59305,
+      "byte_size": 59353,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "69579d56cf4823f51a6ede0300e3d316134d27c66d0663029f7e8dcfbb3795d5"
+        "value": "d3056ec8375f9e80c701c171d68a5ae69c6ea8392f3896d2c5b309ea9338b521"
       }
     },
     {
@@ -145,7 +145,7 @@
       "byte_size": 1482988,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5a78bed2f6b261ed44369be462767e87327c2cbbfdb3ee8cf68b0b9543e447f7"
+        "value": "82fb321dd4c6644b0ccfd7c2eec21931cea982dd3eef2d15f1b34699261a3d96"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/roads_for_completeness.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 5828734,
+      "byte_size": 5829539,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3d0b9e1c6674ba16d70cc1d9466b2e3ab1c589d7b3182b37225dd212ff4d2e25"
+        "value": "25d829f60e62fc2c34fab2cdbbcfd9b7559ca4222650ca1e50d9afe7a3459a74"
       }
     },
     {
@@ -169,7 +169,7 @@
       "byte_size": 323,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e379938b95c5e24334cc4ed2e6c48c448503f8265887305bc21265886c19a1d8"
+        "value": "83162625d8e5af279dc7da1b2c481aa9555911f9a7c9600bba546881c05d0892"
       }
     },
     {
@@ -178,10 +178,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/processed/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 982742,
+      "byte_size": 983107,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3490c142f3b8c3d66a83e9b161966623f8302ae674f34695f844a4bafd2b164e"
+        "value": "bb18c68a730cfeeba07349acf47c065e35ef992b185a6696526dfa9e6de4e1bc"
       }
     }
   ],

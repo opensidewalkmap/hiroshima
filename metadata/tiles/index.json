@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/hiroshima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-28T20:03:47+00:00",
+    "updated": "2026-12-29T17:15:22+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-27T21:21:36Z",
+      "Data Fetching": "2026-12-28T21:21:02Z",
       "Versioning Data": "2026-12-27T15:17:09Z",
-      "Data Pre-Processing": "2026-12-28T20:00:58Z",
-      "Data Quality Tool": "2026-12-28T20:02:01Z",
-      "Completeness Analysis": "2026-12-28T20:03:32Z",
-      "Statistical Charts": "2026-12-28T20:03:47Z",
+      "Data Pre-Processing": "2026-12-29T17:12:23Z",
+      "Data Quality Tool": "2026-12-29T17:13:30Z",
+      "Completeness Analysis": "2026-12-29T17:15:02Z",
+      "Statistical Charts": "2026-12-29T17:15:22Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-27T16:09:38Z",
+      "Pipeline Success": "2026-12-28T20:09:42Z",
       "Wiki check for keys": "2026-12-27T15:20:02Z"
     }
   },
@@ -101,7 +101,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-28T20:03:47+00:00",
+    "generated_at": "2026-12-29T17:15:22+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -117,10 +117,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/crossings.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 1528557,
+      "byte_size": 1528905,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a77183cf3256132516f6a6640c7a73c70a9004bdc1544358ab022389f295f3fb"
+        "value": "9384610e965d0df6301619175d640fddcd177d627eafbff63b057fe9e496d3e1"
       }
     },
     {
@@ -129,10 +129,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/informal_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 551803,
+      "byte_size": 551627,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4f29a7e25ae7345b22d269b1fd192a773d1321f6c05f021c3426c08423413cb9"
+        "value": "eb8cc47cc434181f13720d41cd1930daca5cf173477d48392b5f0508a35844ba"
       }
     },
     {
@@ -141,10 +141,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/kerbs.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 246463,
+      "byte_size": 246607,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a7b7dd5242cba4778951b22fb7f6bea35d6e44e29acc10455e5fc0a2cc2f1594"
+        "value": "cf71f51d1b1223c41968180b951d5e4989161bcf5696cee52178a43129fd036a"
       }
     },
     {
@@ -153,10 +153,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/main_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 2532054,
+      "byte_size": 2532366,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c22f870d215d14181bab19ef40487afdb181ad35b343bea53ecbd604e0e00707"
+        "value": "d565aa516d00edd7e056aefa3c6c93a93dcb7453d4e43c9cfca444f8b65e9f3a"
       }
     },
     {
@@ -165,10 +165,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/pedestrian_areas.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 206218,
+      "byte_size": 206101,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4ef65c917caad71cb1584f2eb7e1bbac97b2fa05eecfa2ae579f6f1ee19c7eaf"
+        "value": "84e8ff0519d4b3d0681f3d98a868ee09acd3b817ef470ad39540fe7253152cbd"
       }
     },
     {
@@ -177,10 +177,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/potential_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 5809265,
+      "byte_size": 5809686,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d90d4174abdf6ae59447f520acd7421d24f953c06a79f5f45d7a2dda1e65d0d3"
+        "value": "8485a3e9070785cf7fac03b9bbe2ff97f62d19fa1454df746042787063eaca90"
       }
     },
     {
@@ -189,10 +189,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/sidewalks.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 2962984,
+      "byte_size": 2963100,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "caf3cd82de4b50bc43162f44cc97736d4302f4f3ff134fda4e4a66a4b6cc40c4"
+        "value": "536f96e7c7c428b57a75ac8f0ba456809b78da2f46f2285811bea5c01beb8c6c"
       }
     },
     {
@@ -201,10 +201,10 @@
       "metadata": "https://opensidewalkmap.github.io/hiroshima/metadata/tiles/stairways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 1287883,
+      "byte_size": 1287945,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "989faca01d9608803bbf4f0202269d4a6ba562c02eab5bc304b0980236dcc62a"
+        "value": "c667b02be36e521fd3a8be4bda6a70f9b310dace021fe2dda7abdc087bc9b0a4"
       }
     },
     {
@@ -216,7 +216,7 @@
       "byte_size": 1644,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0764159e7453f1634afc2cfee7097eb3036e8d2e7d893b2a0d681338e53199f3"
+        "value": "190dd27dd959d7a8a12c798d533666d49a9ee1cc0d90d7e89b1ad41cd861bc9f"
       }
     }
   ],
