@@ -708,7 +708,7 @@
             <div class="glass-panel info-card">
                 <h2>Serverless API Details</h2>
                 <p>OSWM exposes processed city datasets and their ISO-aligned JSON metadata as static files hosted on GitHub Pages. Every data endpoint links to its metadata record.</p>
-                <p id="data-generated-at">Data generated: <time datetime="2026-12-29T17:12:23Z">2026-12-29 17:12:23 UTC</time></p>
+                <p id="data-generated-at">Data generated: <time datetime="2026-12-31T17:09:24Z">2026-12-31 17:09:24 UTC</time></p>
                 <div class="base-url-box" id="base-url-display"></div>
             </div>
 
@@ -2130,6 +2130,21 @@ print(data)</pre>
       "snippets": [
         "javascript",
         "python",
+        "curl"
+      ]
+    },
+    "deliverable": "data_quality",
+    "metadata_path": null
+  },
+  {
+    "category": "Global Quality Metrics",
+    "path": "quality_check/completeness/history/cebca30b295614dce98c5fb2ce55a7fe030ad37b20040c2d484224cd67036111/000000.bin",
+    "format": "File",
+    "description": "Data quality asset file: 000000.bin",
+    "capabilities": {
+      "action": "download-resource",
+      "action_label": "Download File",
+      "snippets": [
         "curl"
       ]
     },
@@ -6685,6 +6700,40 @@ print(data)</pre>
     },
     "deliverable": "map_data",
     "metadata_path": "metadata/vrts/index.json"
+  },
+  {
+    "category": "Folder Indexes",
+    "path": "quality_check/completeness/history/cebca30b295614dce98c5fb2ce55a7fe030ad37b20040c2d484224cd67036111/index.json",
+    "format": "JSON",
+    "description": "Folder-level data index describing files and subdirectories available inside the 'history/cebca30b295614dce98c5fb2ce55a7fe030ad37b20040c2d484224cd67036111' folder.",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "data_quality",
+    "metadata_path": null
+  },
+  {
+    "category": "Folder Indexes",
+    "path": "quality_check/completeness/history/index.json",
+    "format": "JSON",
+    "description": "Folder-level data index describing files and subdirectories available inside the 'completeness/history' folder.",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "data_quality",
+    "metadata_path": null
   },
   {
     "category": "Folder Indexes",

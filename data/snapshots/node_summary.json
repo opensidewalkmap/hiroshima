@@ -1,12 +1,12 @@
 {
     "schema_version": 1,
     "node_name": "Hiroshima, Japan",
-    "generated_at": "2026-12-29T17:13:13.931822+00:00",
+    "generated_at": "2026-12-31T17:10:10.860650+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 27989,
-            "known": 27989,
+            "total": 27990,
+            "known": 27990,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
@@ -31,7 +31,7 @@
                 },
                 {
                     "value": "potential_footways",
-                    "count": 3345,
+                    "count": 3346,
                     "percent": 11.95,
                     "color": "#9569a4"
                 },
@@ -66,16 +66,16 @@
                 "percent": 39.94,
                 "color": "steelblue"
             },
-            "shannonEntropy": 1.548393,
-            "effectiveDiversity": 4.703904,
-            "lengthFeatureCount": 26742,
-            "totalLengthKm": 2197.985534,
+            "shannonEntropy": 1.548413,
+            "effectiveDiversity": 4.704001,
+            "lengthFeatureCount": 26743,
+            "totalLengthKm": 2197.995798,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
                 "sidewalks": 908.418938,
                 "crossings": 70.355883,
                 "main_footways": 231.668701,
-                "potential_footways": 829.732571,
+                "potential_footways": 829.742835,
                 "stairways": 18.887296,
                 "kerbs": 0.0,
                 "pedestrian_areas": 0.0,
@@ -538,56 +538,56 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 27989,
+            "total": 27990,
             "known": 27986,
-            "unknown": 3,
+            "unknown": 4,
             "unknownPercent": 0.01,
             "invalid": 0,
-            "min": 0.008214,
-            "max": 22.387406,
-            "mean": 7.514185,
-            "median": 6.896646,
+            "min": 0.013689,
+            "max": 22.392882,
+            "mean": 7.519661,
+            "median": 6.902122,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 8029,
+                    "count": 7911,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 3321,
+                    "count": 3438,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 1233,
+                    "count": 1230,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 2833,
+                    "count": 2794,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 2060,
+                    "count": 2041,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 10510,
+                    "count": 10572,
                     "color": "#440154"
                 }
             ],
@@ -618,9 +618,9 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 27989,
+            "total": 27990,
             "known": 27968,
-            "unknown": 3,
+            "unknown": 4,
             "unknownPercent": 0.01,
             "invalid": 18,
             "min": 1.0,

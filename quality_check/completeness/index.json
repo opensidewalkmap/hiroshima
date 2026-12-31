@@ -3,5 +3,7 @@
     "files": [
         "data.json"
     ],
-    "subfolders": []
+    "subfolders": [
+        "history"
+    ]
 }
